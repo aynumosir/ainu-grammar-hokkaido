@@ -9,26 +9,122 @@
 			p="124, 434"
 		/>; <Ref k="refsing1986" p="46, 191" />; <Ref k="shibatani1990" p="18" />; <Ref
 			k="sato2008"
-			p="9, 365"
+			p="9, 184, 365"
 		/>; <Ref k="bugaeva2008" />; <Ref k="bugaeva2012" p="492–493" />; <Ref k="bugaeva2014" />).
-		Verbs carry no dedicated affixes for past, present, or future time. A bare finite verb is
-		compatible with past, present, or future reference depending on discourse context, lexical
-		aspect (Aktionsart), temporal adverbials, and aspectual or modal auxiliaries (<Ref
-			k="yoshikawa2022"
-			p="§19.2"
-		/>).
+		Verbs carry no dedicated affixes for past, present, or future time. A bare finite verb refers
+		to an event irrespective of its location on a linear timeline relative to the moment of speech;
+		whether a main clause or a relative clause receives a past, present, or future reading depends
+		on discourse context, lexical aspect (Aktionsart), temporal adverbials, and aspectual or modal
+		auxiliaries (<Ref k="yoshikawa2022" p="§19.2" />; <Ref k="sato2008" p="18, 169" />; <Ref
+			k="shibatani1990"
+		/>; <Ref k="refsing1986" />).
 	</p>
 
 	<p>
-		Temporal location is anchored lexically by adverbs such as <A w="tane" gl="now" />, <A
-			w="nisatta"
-			gl="tomorrow"
-		/>, and <i lang="ain-Latn">kesto kesto</i> ‘every day’, or inferred from prospective and
-		conjectural auxiliaries such as <i lang="ain-Latn">kusu ne</i> ‘intend to, will’ and <A
-			w="nankor"
-			gl="probably"
-		/> (see <Xr ch="modality-and-evidentiality" />).
+		Scholars differ on the default temporal reading of an isolated bare verb ‹contested›. Early
+		work by Kindaichi (cited in <Ref k="refsing1986" />) claimed that Ainu makes no temporal
+		distinctions and expresses everything as past, and <Ref k="shibatani1990" p="18" /> observes
+		that the plain form of an action or process verb is typically translated as a simple past.
+		Chiri (cited in <Ref k="refsing1986" />) qualified this for Sakhalin Ainu, arguing that only
+		non-stative verbs require a past translation in isolated direct mood, whereas stative verbs
+		translate as present progressive. For Sakhalin Ainu, <Ref k="murasaki2025" p="23, 93" />
+		similarly characterizes the zero auxiliary as encoding past or habitual action while allowing
+		bare verbs to state certain facts in either the present or the past. <Ref k="refsing1986" />
+		rejects an inherent past default altogether, holding that a bare form such as <i
+			lang="ain-Latn">oman</i
+		> signifies only the verbal concept with its person argument.
 	</p>
+
+	<p>
+		When speakers explicitly anchor an utterance relative to speech time, they rely on four
+		non-tense mechanisms (<Ref k="nakagawa2024" p="434–436" />): (1) temporal deictic adverbs such
+		as <i lang="ain-Latn">numan</i> ‘yesterday’ and <A w="nisatta" gl="tomorrow" /> (without which
+		an otherwise identical clause can be interpreted as either past or future); (2) volitional,
+		prospective, and imminent auxiliaries such as <i lang="ain-Latn">kus(u) ne</i> ‘intend to’,
+		<i lang="ain-Latn">oasi</i> ‘will surely / begin to’, <i lang="ain-Latn">etokus</i> ‘be about
+		to’, <i lang="ain-Latn">etokoyki</i> ‘prepare to’, and conjectural <A w="nankor" gl="probably" />
+		for future reference (see <Xr ch="modality-and-evidentiality" />); (3) sentence-final
+		evidential phrases and existential aspect for present reference; and (4) completive and
+		perfective auxiliaries (<i lang="ain-Latn">a</i>, <i lang="ain-Latn">nisa</i>, <i
+			lang="ain-Latn">wa isam</i
+		>, <i lang="ain-Latn">wa okere</i>) for anteriority. Forms such as <i lang="ain-Latn">a</i>,
+		<i lang="ain-Latn">nisa</i>, and <i lang="ain-Latn">wa okere</i> are fundamentally aspectual
+		rather than temporal: they yield a relative past reading only when anchored to speech time,
+		and in non-present narrative frames they do not necessarily denote past time (<Ref
+			k="nakagawa2024"
+			p="436"
+		/>). In semi-direct reported discourse, lexical temporal deictics such as <A w="tane" /> and
+		<i lang="ain-Latn">tan-ukuran</i> ‘tonight’ do not undergo deictic shift (<Ref
+			k="bugaeva2008"
+		/>).
+	</p>
+
+	<table>
+		<thead>
+			<tr>
+				<th>Temporal Adverb</th>
+				<th>Reference Span</th>
+				<th>Notes &amp; Fixed Collocations</th>
+				<th>Sources</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td><A w="tane" /></td>
+				<td>‘right now’</td>
+				<td>Encompasses a broad present span, including just before and just after speech time</td>
+				<td><Ref k="sato2008" p="186" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">tap</i></td>
+				<td>Immediate past</td>
+				<td>Combines as <i lang="ain-Latn">tap tane</i> ‘just now’, <i lang="ain-Latn">tap tanto</i> ‘just today’, <i lang="ain-Latn">tap núman</i> ‘just yesterday’; <i lang="ain-Latn">tap oro wano / wa un</i> ‘after that’</td>
+				<td><Ref k="sato2008" p="186" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">ésir</i></td>
+				<td>‘a little while ago, just before’</td>
+				<td>Recent past anchor</td>
+				<td><Ref k="sato2008" p="186" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">tanto</i></td>
+				<td>‘today’</td>
+				<td>Present-day frame</td>
+				<td><Ref k="sato2008" p="187" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">núman</i> (<i lang="ain-Latn">numan</i>)</td>
+				<td>‘yesterday’</td>
+				<td>Past-day anchor</td>
+				<td><Ref k="sato2008" p="187" />; <Ref k="nakagawa2024" p="434" /></td>
+			</tr>
+			<tr>
+				<td><A w="nisatta" /></td>
+				<td>‘tomorrow’</td>
+				<td>Future-day anchor</td>
+				<td><Ref k="sato2008" p="187" />; <Ref k="nakagawa2024" p="434" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">teta</i></td>
+				<td>‘the other day’</td>
+				<td>Recent non-immediate past</td>
+				<td><Ref k="sato2008" p="186" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">teeta</i></td>
+				<td>‘long ago, in the past’</td>
+				<td>Remote past noun/adverb</td>
+				<td><Ref k="sato2008" p="186" /></td>
+			</tr>
+			<tr>
+				<td><i lang="ain-Latn">kesto kesto</i></td>
+				<td>‘every day’</td>
+				<td>Habitual / iterative frame</td>
+				<td><Ref k="ilcaa1976" /></td>
+			</tr>
+		</tbody>
+	</table>
 
 	<Ex
 		m="nisatta onuman anakne sine ancikar ne kusu"
@@ -49,6 +145,24 @@
 	/>
 
 	<Ex
+		m="an epitta paye=an kusu ne na"
+		g="one throughout go=4.S PURP COP FIN"
+		tr="I intend to travel through the night."
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, isoytak monologue 2 [aa-irc/004#51]"
+	/>
+
+	<Ex
+		m="nisatta kunneywa tunas soyne=an nankor kusu"
+		g="tomorrow morning early go.out=4.S probably because"
+		tr="Tomorrow morning I will probably go out early —"
+		cite="nakagawa2024"
+		dial="SAR"
+		place="Nakagawa ex. 468"
+	/>
+
+	<Ex
 		m="nani pirka nankor"
 		g="soon be.good probably"
 		tr="It will probably get better soon."
@@ -56,46 +170,84 @@
 		dial="SAR"
 		place="Kawakami Matsuko, isoytak monologue 2 [aa-irc/004#84]"
 	/>
+
+	<Ex
+		m="apeoy anak an hine ape ruyruy kor an"
+		g="hearth TOP exist CONJ fire burn.vigorously while exist"
+		tr="The hearth was there, and the fire was burning vigorously."
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, uwepeker 7 [aa-irc/005#52]"
+	/>
 </S>
 
 <S t="Architecture of Existential Aspect Constructions" id="existential-aspect-architecture">
 	<p>
-		Grammatical aspect in Hokkaido Ainu is expressed predominantly through analytical pair-verb
-		constructions consisting of a main verb, a conjunctive particle (<A w="kor" />, <A w="wa" />, <A
-			w="kane"
-		/>/<i lang="ain-Latn">kan</i>, <A w="hine" />, <A w="no" />, or <i lang="ain-Latn">tek</i>),
-		and the existential verb <A w="an" gl="exist (SG)" /> / <A w="oka" gl="exist (PL)" /> (also
-		<i lang="ain-Latn">okay</i>) ‹consensus› (<Ref k="yoshikawa2022" p="§19.1" />; <Ref
-			k="nakagawa2024"
-			p="439"
-		/>; <Ref k="bugaeva2012" p="494–495" />). Following Yoshikawa, these constructions are termed
-		<em>existential aspect</em> (<Ref k="nakagawa2024" p="439" />).
-	</p>
-
-	<p>
-		Syntactically, existential aspect constructions originated in adverbial clause linkage and
-		retain biclausal properties ‹consensus› (<Ref k="takahashi2022" p="§18.2" />; <Ref
+		Although Hokkaido Ainu lacks tense inflection, it possesses a rich system of aspectual
+		constructions that specify how an event unfolds in time (<Ref k="nakagawa2024" p="437" />).
+		Grammatical aspect is expressed predominantly through analytical pair-verb constructions
+		consisting of a main verb, a conjunctive particle (<A w="kor" />, <A w="wa" />, <A w="kane" />/<i
+			lang="ain-Latn">kan</i
+		>, <A w="hine" />, <A w="no" />, or <i lang="ain-Latn">tek</i>), and the existential verb
+		<A w="an" gl="exist (SG)" /> / <A w="oka" gl="exist (PL)" /> (also <i lang="ain-Latn">okay</i>)
+		‹consensus› (<Ref k="yoshikawa2022" p="§19.1" />; <Ref k="nakagawa2024" p="439" />; <Ref
 			k="bugaeva2012"
 			p="494–495"
-		/>; <Ref k="nakagawa2024" p="442" />). Both the notional verb and the existential verb appear
-		in full finite form and carry pronominal subject affixes (for example, <i lang="ain-Latn"
-			>ku=tere wa k=an</i
-		>
-		‘I am waiting’); moreover, the two verbs do not always share a coreferential subject when a
-		transitive verb combines with <i lang="ain-Latn">wa an</i> (<Ref k="nakagawa2024" p="442" />;
-		<Ref k="refsing1986" />; <Ref k="sato2008" p="198, 201" />).
+		/>; <Ref k="takahashi2022" p="§18.2" />). Following Yoshikawa, these constructions are termed
+		<em>existential aspect</em> (<Ref k="nakagawa2024" p="439" />). Only a small, largely fixed
+		set of conjunctions (<i lang="ain-Latn">wa</i>, <i lang="ain-Latn">kor</i>, and rarely <i
+			lang="ain-Latn">hine</i
+		>) links the two verbs in Hokkaido pair-verb constructions (<Ref k="bugaeva2012" p="494–495" />).
 	</p>
 
 	<p>
-		Aspectual marking is not obligatory in Ainu: a bare verb can express the continuation of an
+		Syntactically, existential aspect constructions differ sharply from postverbal aspectual
+		auxiliaries such as <i lang="ain-Latn">a</i>, <i lang="ain-Latn">nisa</i>, or <i
+			lang="ain-Latn">ranke</i
+		>. Whereas true aspectual auxiliaries take no personal affixes (<Ref k="shibatani1990" />),
+		existential aspect originated in adverbial clause linkage and retains biclausal properties
+		‹consensus› (<Ref k="takahashi2022" p="§18.2" />; <Ref k="bugaeva2012" p="494–495" />; <Ref
+			k="nakagawa2024"
+			p="442"
+		/>). Both the notional verb and the existential verb appear in full finite form and must carry
+		pronominal subject affixes (for example, <i lang="ain-Latn">ku=tere wa k=an</i> ‘I am waiting’).
+		Because each verb phrase contains only one finite head verb, <Ref k="nakagawa2024" p="442" />
+		analyzes <i lang="ain-Latn">ku=tere wa k=an</i> as two complete clauses joined by a connective
+		particle; moreover, the two verbs do not always share a coreferential subject when a transitive
+		verb combines with <i lang="ain-Latn">wa an</i> (<Ref k="nakagawa2024" p="442–443" />; <Ref
+			k="bugaeva2012"
+			p="494–495"
+		/>; <Ref k="refsing1986" />; <Ref k="sato2008" p="198, 201" />).
+	</p>
+
+	<p>
+		Aspectual marking is not obligatory in Hokkaido Ainu, and the verb lexicon has no
+		morphological opposition between perfective and imperfective stems (<Ref
+			k="yoshikawa2022"
+			p="§19.2, §19.5"
+		/>; <Ref k="takahashi2022" p="§18.1" />). A bare verb can express the continuation of an
 		action or state without <i lang="ain-Latn">kor an</i> or <i lang="ain-Latn">wa an</i> (<Ref
 			k="yoshikawa2022"
 			p="§19.2"
 		/>). On this basis, <Ref k="nakagawa2024" p="442" /> and <Ref k="yoshikawa2022" p="§19.5" />
 		argue that existential aspect forms are analytical constructions expressing aspectual meanings
-		rather than fully grammaticalized inflectional aspects ‹contested›. When present, the
-		existential verb <i lang="ain-Latn">an</i> anchors continuity to the speech-time or narrative
-		reference frame (<Ref k="yoshikawa2022" p="§19.5" />).
+		rather than fully grammaticalized inflectional aspects ‹contested›. In Shizunai Ainu, <Ref
+			k="refsing1986"
+			p="192, 195"
+		/> organizes the analytical aspectual system around the speaker’s temporal reference frame,
+		distinguishing <em>imperfective aspect</em> (a process coextensive with or exceeding the
+		frame, continuing before and beyond it) from <em>uncompleted aspect</em> (simultaneity with
+		the frame). When existential aspect (<i lang="ain-Latn">kor an</i>, <i lang="ain-Latn"
+			>wa an</i
+		>, <i lang="ain-Latn">kane an</i>, or <i lang="ain-Latn">hine an</i>) is used, the existential
+		verb <i lang="ain-Latn">an</i> anchors continuity to speech time or the narrative reference
+		point (<Ref k="yoshikawa2022" p="§19.5" />). In negative subordinate clauses, the progressive
+		versus resultative opposition is suspended in favor of <i lang="ain-Latn">no</i>, which <Ref
+			k="takahashi2022"
+			p="§18.5"
+		/> analyzes as a grammatical dependency of aspect on negation (see <Xr
+			ch="negation-and-polarity"
+		/>).
 	</p>
 
 	<table>
@@ -157,10 +309,10 @@
 				<td><Ref k="refsing1986" p="195" />; <Ref k="murasaki2025" p="36, 69" /></td>
 			</tr>
 			<tr>
-				<td><i lang="ain-Latn">V a</i> / <i lang="ain-Latn">V aan (awan)</i> / <i lang="ain-Latn">V nisa</i></td>
-				<td>Perfective (<i lang="ain-Latn">a</i>); perfect/mirative (<i lang="ain-Latn">aan</i>); recent perfect (<i lang="ain-Latn">nisa</i>)</td>
-				<td>Saru, Chitose, Horobetsu</td>
-				<td><Ref k="nakagawa2024" p="305, 311" />; <Ref k="yoshikawa2022" p="§19.5" /></td>
+				<td><i lang="ain-Latn">V a / rok</i>; <i lang="ain-Latn">V aan / rokoka</i>; <i lang="ain-Latn">V nisa</i></td>
+				<td>Perfective/anterior (<i lang="ain-Latn">a</i>); perfect/mirative (<i lang="ain-Latn">aan</i>); recent perfect (<i lang="ain-Latn">nisa</i>)</td>
+				<td>Saru, Chitose, Horobetsu, Tokachi (<i lang="ain-Latn">nisa</i> absent in Shizunai)</td>
+				<td><Ref k="nakagawa2024" p="305–311" />; <Ref k="yoshikawa2022" p="§19.4–19.5" /></td>
 			</tr>
 			<tr>
 				<td><i lang="ain-Latn">V ranke</i></td>
@@ -169,10 +321,10 @@
 				<td><Ref k="refsing1986" p="199, 246" />; <Ref k="nakagawa2024" p="312" /></td>
 			</tr>
 			<tr>
-				<td><i lang="ain-Latn">V kusu 'an / okay</i></td>
-				<td>Progressive / durative</td>
+				<td><i lang="ain-Latn">V kusu 'an / okay</i>; <i lang="ain-Latn">V hV ne'an</i></td>
+				<td>Progressive/durative; ‘properly done’</td>
 				<td>Sakhalin (cited for contrast)</td>
-				<td><Ref k="murasaki2025" p="33, 69" />; <Ref k="bugaeva2022" p="§20.6" /></td>
+				<td><Ref k="murasaki2025" p="33, 69, 94" />; <Ref k="bugaeva2022" p="§20.6" /></td>
 			</tr>
 		</tbody>
 	</table>
@@ -189,8 +341,11 @@
 			k="takahashi2022"
 			p="§18.3"
 		/>). In <i lang="ain-Latn">kor an</i>, the subject of the notional verb and the subject of
-		<i lang="ain-Latn">an</i>/<i lang="ain-Latn">oka</i> co-refer as a rule and take identical
-		nominative personal affixes (<Ref k="nakagawa2024" p="442" />; <Ref k="sato2008" p="196" />).
+		<i lang="ain-Latn">an</i>/<i lang="ain-Latn">oka</i> co-refer as a rule, so both verbs inflect
+		with identical nominative personal affixes and agree in number (<Ref
+			k="nakagawa2024"
+			p="442"
+		/>; <Ref k="sato2008" p="196" />; <Ref k="yoshikawa2022" p="§19.2" />).
 	</p>
 
 	<Ex
@@ -209,9 +364,18 @@
 		dial="SAR"
 	/>
 
+	<Ex
+		m="yukkoterke kor an ayne"
+		g="leap.at.deer while exist then"
+		tr="while (he) was springing upon the deer —"
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, isoytak monologue 1 [aa-irc/003#64]"
+	/>
+
 	<p>
-		The exact reading of <i lang="ain-Latn">kor an</i> varies systematically with the lexical
-		semantic class of the predicate (<Ref k="yoshikawa2022" p="§19.3" />; <Ref
+		The aspectual reading of <i lang="ain-Latn">kor an</i> varies systematically across five
+		lexical verb classes (<Ref k="yoshikawa2022" p="§19.3" />; <Ref
 			k="nakagawa2024"
 			p="440–442"
 		/>; <Ref k="sato2008" p="196–197" />):
@@ -219,19 +383,33 @@
 
 	<ul>
 		<li>
-			With <strong>action verbs</strong>, <i lang="ain-Latn">kor an</i> expresses an ongoing
-			activity in progress, as well as habitual or repeated action.
+			With <strong>non-stative action verbs</strong>, <i lang="ain-Latn">kor an</i> expresses
+			continuation of an activity in progress, habituality, or repetition.
 		</li>
 		<li>
-			With <strong>change-of-state verbs</strong> (including motion and bounded stative verbs),
-			<i lang="ain-Latn">kor an</i> expresses the ongoing process leading up to the change (an
-			inceptive or preparatory phase), as in <i lang="ain-Latn">ek kor an</i> ‘is coming (on the
-			way)’ or <i lang="ain-Latn">sirpeker kor an</i> ‘dawn is breaking’.
+			With <strong>verbs encoding both action and change of state</strong> (such as perception and
+			cognition verbs), <i lang="ain-Latn">kor an</i> highlights the action component — ongoing
+			activity, habituality, or repetition — in contrast to <i lang="ain-Latn">wa an</i>, which
+			highlights the resultant change.
 		</li>
 		<li>
-			With <strong>unbounded stative verbs</strong>, inchoative readings are rarely attested in
-			practice (<Ref k="nakagawa2024" p="441" />); instead, <i lang="ain-Latn">kor an</i> denotes
-			‘living in the state of …’, yielding a habitual or simple stative interpretation (<Ref
+			With <strong>change-of-state verbs</strong> (including motion predicates), <i
+				lang="ain-Latn">kor an</i
+			> expresses the ongoing progression leading up to the change (an inceptive or preparatory
+			phase), as in <i lang="ain-Latn">ek kor an</i> ‘is coming (on the way)’ or <i
+				lang="ain-Latn">sirpeker kor an</i
+			> ‘dawn is breaking’.
+		</li>
+		<li>
+			With <strong>bounded stative verbs</strong>, <i lang="ain-Latn">kor an</i> denotes the
+			progressive process of entering the state.
+		</li>
+		<li>
+			With <strong>unbounded stative verbs</strong>, inchoative readings are rarely attested (<Ref
+				k="nakagawa2024"
+				p="441"
+			/>); instead, <i lang="ain-Latn">kor an</i> denotes habituality, repetition, or ‘living in
+			the state of …’, yielding a simple stative interpretation (<Ref
 				k="yoshikawa2022"
 				p="§19.3"
 			/>; <Ref k="nakagawa2024" p="442" />).
@@ -255,14 +433,12 @@
 	/>
 
 	<p>
-		Across all verb classes, <i lang="ain-Latn">kor an</i> productively encodes habitual and
-		iterated situations rather than strictly speech-time progressivity (<Ref
-			k="nakagawa2024"
-			p="441"
-		/>; <Ref k="sato2008" p="197" />; <Ref k="bugaeva2012" p="494–495" />; <Ref
-			k="yoshikawa2022"
-			p="§19.3"
-		/>).
+		Across all verb classes regardless of lexical semantics, <i lang="ain-Latn">kor an</i>
+		productively encodes habitual and iterated situations rather than strictly speech-time
+		progressivity (<Ref k="nakagawa2024" p="441" />; <Ref k="sato2008" p="197" />; <Ref
+			k="bugaeva2012"
+			p="494–495"
+		/>; <Ref k="yoshikawa2022" p="§19.3" />).
 	</p>
 
 	<Ex
@@ -304,18 +480,19 @@
 
 	<p>
 		<i lang="ain-Latn">wa an</i> attaches primarily to change-of-state verbs — verbs of motion,
-		posture, possession (e.g., <A w="kor" gl="hold, have" />, <A w="mi" gl="wear" />), and bodily
-		transition (e.g., <A w="ray" gl="die" />, <A w="mokor" gl="fall asleep" />, <A
-			w="hosipi"
-			gl="return"
-		/>, <i lang="ain-Latn">eus</i> ‘be caught’) — to express the continuation of the direct, physically
-		manifest resultant state at reference time (<Ref k="nakagawa2024" p="439–444" />; <Ref
-			k="sato2008"
-			p="4, 87, 197–198, 312"
-		/>; <Ref k="yoshikawa2022" p="§19.2" />). Thus <i lang="ain-Latn">ek kor an</i> contrasts
-		sharply with <i lang="ain-Latn">ek wa an</i>, and ‘be asleep’ is consistently rendered as a
-		resultant state <i lang="ain-Latn">mokor wa an</i> because <A w="mokor" /> denotes the
-		transition into sleep (<Ref k="nakagawa2024" p="441, 444" />).
+		posture, broad possession (e.g., <A w="kor" gl="hold, have" />, <A w="mi" gl="wear" />), and
+		bodily or positional transition (e.g., <A w="ray" gl="die" />, <A w="mokor" gl="fall asleep" />,
+		<A w="hosipi" gl="return" />, <i lang="ain-Latn">eus</i> ‘be caught’) — to express the
+		continuation of a direct, physically manifest resultant state at reference time (<Ref
+			k="nakagawa2024"
+			p="439–444"
+		/>; <Ref k="sato2008" p="4, 87, 197–198, 312" />; <Ref k="yoshikawa2022" p="§19.2" />). Thus
+		<i lang="ain-Latn">ek kor an</i> contrasts sharply with <i lang="ain-Latn">ek wa an</i>, and
+		the state of being asleep is consistently rendered as <i lang="ain-Latn">mokor wa an</i>
+		because <A w="mokor" /> lexically encodes the transition from waking to sleep (<Ref
+			k="nakagawa2024"
+			p="441, 444"
+		/>).
 	</p>
 
 	<Ex
@@ -332,6 +509,15 @@
 		tr="has arrived and is (now) here"
 		cite="nakagawa2024:441"
 		dial="SAR"
+	/>
+
+	<Ex
+		m="ek wa an pe hoppa kor"
+		g="come CONJ exist NMLZ send.away CONJ"
+		tr="taking away what had arrived, and"
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, uwepeker 8 (part 1) [aa-irc/006#146]"
 	/>
 
 	<Ex
@@ -356,34 +542,45 @@
 			w="uenewsar"
 			gl="chat"
 		/> do not normally combine with <i lang="ain-Latn">wa an</i> (*<i lang="ain-Latn">ipe wa an</i
-		>, *<i lang="ain-Latn">tapkar wa an</i>); <i lang="ain-Latn">wa an</i> cannot express an
-		indirect or experiential action-perfect (<Ref k="nakagawa2024" p="441" />; <Ref
+		>, *<i lang="ain-Latn">tapkar wa an</i>, *<i lang="ain-Latn">uenewsar wa an</i>); <i
+			lang="ain-Latn">wa an</i
+		> has no action-perfect use and cannot express an indirect result that is not physically
+		manifest at speech time (<Ref k="nakagawa2024" p="441" />; <Ref
 			k="sato2008"
 			p="4, 198, 201"
 		/>; <Ref k="takahashi2022" p="§18.3" />; <Ref k="yoshikawa2022" p="§19.2" />). To express
-		indirect completion with action verbs, Ainu uses the auxiliary <i lang="ain-Latn">a</i> (<Ref
-			k="sato2008"
-			p="201"
-		/>). Lexical conceptualization also governs verb selection: <A w="tere" gl="wait" /> takes
-		<i lang="ain-Latn">wa an</i> (entering and remaining in a waiting state), whereas <i
-			lang="ain-Latn">ekanunara</i
-		> ‘wait eagerly’ takes <i lang="ain-Latn">kor an</i> (<Ref k="nakagawa2024" p="445" />; <Ref
-			k="sato2008"
-			p="198"
-		/>). Perception and cognition verbs such as <A w="nukar" gl="see" />, <A w="nu" gl="hear" />,
-		and <A w="eramuan" gl="understand" /> allow both <i lang="ain-Latn">kor an</i> (active
-		process or acquisition) and <i lang="ain-Latn">wa an</i> (passive sight or acquired state),
-		while intransitive <A w="inkar" gl="look" /> takes only <i lang="ain-Latn">wa an</i> (<Ref
+		indirect completion with action verbs, Hokkaido Ainu uses the auxiliary <i lang="ain-Latn">a</i>
+		(<Ref k="sato2008" p="198, 201" />). Lexical conceptualization also determines verb selection:
+		<A w="tere" gl="wait" /> is conceived as entering and remaining in a waiting state at a place
+		and therefore takes <i lang="ain-Latn">wa an</i>, whereas <i lang="ain-Latn">ekanunara</i> ‘wait
+		eagerly’ is conceived as an activity and takes <i lang="ain-Latn">kor an</i> (<Ref
 			k="nakagawa2024"
 			p="445"
-		/>; <Ref k="sato2008" p="199" />).
+		/>; <Ref k="sato2008" p="198" />). Perception and cognition verbs such as <A
+			w="nukar"
+			gl="see"
+		/>, <A w="nu" gl="hear" />, and <A w="eramuan" gl="understand" /> allow both <i lang="ain-Latn"
+			>kor an</i
+		> (active process or perception acquisition) and <i lang="ain-Latn">wa an</i> (passive sight or
+		acquired state; Nakagawa 1981, cited in <Ref k="nakagawa2024" p="445" />; <Ref
+			k="sato2008"
+			p="199"
+		/>), while intransitive <A w="inkar" gl="look" /> takes only <i lang="ain-Latn">wa an</i> (<Ref
+			k="nakagawa2024"
+			p="445"
+		/>).
 	</p>
 
 	<p>
-		When <i lang="ain-Latn">wa an</i> attaches to a transitive verb that induces a change of state
-		in its object, the existential auxiliary <i lang="ain-Latn">an</i>/<i lang="ain-Latn">oka</i>
-		agrees in person and number with the <strong>object</strong> rather than the subject ‹consensus›
-		(<Ref k="nakagawa2024" p="440, 443" />; <Ref k="sato2008" p="198, 201" />).
+		Person agreement in <i lang="ain-Latn">wa an</i> follows a three-way syntactic pattern
+		‹consensus› (<Ref k="nakagawa2024" p="440, 443" />; <Ref k="sato2008" p="198, 201" />): (1)
+		with an intransitive verb, both the main verb and <i lang="ain-Latn">an</i>/<i lang="ain-Latn"
+			>oka</i
+		> carry the same nominative personal affix; (2) with a transitive verb whose subject is
+		coreferential with the subject of <i lang="ain-Latn">an</i>, both again carry the same
+		nominative affix; and (3) with a transitive verb that induces a change of state in its object,
+		the main verb carries the agent affix while <i lang="ain-Latn">an</i>/<i lang="ain-Latn">oka</i>
+		agrees in person and number with the affected <strong>patient</strong>.
 	</p>
 
 	<Ex
@@ -395,20 +592,26 @@
 	/>
 
 	<p>
-		With inherently stative or existential verbs, <i lang="ain-Latn">wa an</i> denotes either a
-		simple state or a temporary, contingent state (<Ref k="nakagawa2024" p="440" />; <Ref
+		With inherently stative or existential verbs, scholars note a subtle pragmatic range
+		‹contested›. Satō (2007, cited in <Ref k="nakagawa2024" p="440" />; <Ref
 			k="sato2008"
-			p="199–200, 333"
-		/>). Thus <i lang="ain-Latn">an wa an</i> (assimilated <i lang="ain-Latn">an ma an</i>)
-		conveys ‘happening to be there temporarily’ (<Ref k="sato2008" p="199, 347" />), while stative
-		predicates of well-being such as <A w="iwanke" gl="be well" />, <i lang="ain-Latn">tótek</i>
-		‘be safe’, and <A w="siknu" gl="live" /> rarely stand alone and typically take <i
+			p="199–200, 333, 347"
+		/>) proposes that <i lang="ain-Latn">wa an</i> on permanent stative or existential verbs
+		denotes a temporary or fortuitous state (‘it so happened that’), as in <i lang="ain-Latn"
+			>an wa an</i
+		> (assimilated <i lang="ain-Latn">an ma an</i>) ‘happening to be there temporarily’. Yoshikawa
+		(2021a, cited in <Ref k="nakagawa2024" p="440" />; <Ref k="yoshikawa2022" p="§19.3" />)
+		observes in Saru and Chitose texts that temporariness is graded and that stative + <i
 			lang="ain-Latn">wa an</i
-		> (<Ref k="sato2008" p="200" />). Under negation, the affirmative contrast between <i
-			lang="ain-Latn">wa an</i
-		> and <i lang="ain-Latn">kor an</i> is neutralized in the pattern <i lang="ain-Latn"
-			>(ka) somo ki no an</i
-		> ‘remain without doing’ (<Ref k="sato2008" p="200" />; see <Xr ch="negation-and-polarity" />).
+		> can also express a simple or permanent state. Stative predicates of well-being such as <A
+			w="iwanke"
+			gl="be well"
+		/>, <i lang="ain-Latn">tótek</i> ‘be safe’, and <A w="siknu" gl="live" /> rarely stand alone
+		and typically take <i lang="ain-Latn">wa an</i> (<Ref k="sato2008" p="200" />). Under
+		negation, the affirmative contrast between <i lang="ain-Latn">wa an</i> and <i lang="ain-Latn"
+			>kor an</i
+		> is neutralized in the pattern <i lang="ain-Latn">(ka) somo ki no an</i> ‘remain without
+		doing’ (<Ref k="sato2008" p="200" />; see <Xr ch="negation-and-polarity" />).
 	</p>
 
 	<table>
@@ -443,7 +646,7 @@
 			<tr>
 				<td>Unbounded stative / existential verbs (<A w="an" />, <A w="iwanke" />)</td>
 				<td>Habitual, repetition, or living in a state (rare)</td>
-				<td>Simple state or temporary / fortuitous state</td>
+				<td>Simple state, permanent state, or temporary / fortuitous state</td>
 			</tr>
 		</tbody>
 	</table>
@@ -492,18 +695,16 @@
 			p="447"
 		/>). Satō (2002, cited in <Ref k="nakagawa2024" p="447" />) traces <i lang="ain-Latn">kane</i>
 		to a degree conjunctive particle (‘to the extent of’) that bleached into a pure simultaneity
-		marker in Shizunai and Samani. Note a terminological disagreement in the literature: <Ref
-			k="refsing1986"
-			p="32"
-		/> analyzes Shizunai <i lang="ain-Latn">kane an</i> (parallel to Saru <i lang="ain-Latn"
+		marker in Shizunai and Samani. Note a terminological disagreement in the literature ‹contested›:
+		<Ref k="refsing1986" p="32" /> analyzes Shizunai <i lang="ain-Latn">kane an</i> (parallel to
+		Saru <i lang="ain-Latn">kor an</i>) as <em>uncompleted aspect</em> (simultaneity with the
+		speaker’s temporal frame), whereas <Ref k="kindaichi1936" /> labels <i lang="ain-Latn"
 			>kor an</i
-		>) as <em>uncompleted aspect</em> (simultaneity with the speaker’s temporal frame), whereas
-		<Ref k="kindaichi1936" /> labels <i lang="ain-Latn">kor an</i> progressive and <i
-			lang="ain-Latn">kane an</i
-		> durative ‹contested›. As with <i lang="ain-Latn">wa an</i>, <A w="patek" gl="only" /> can
-		intervene between <i lang="ain-Latn">kane</i> and <i lang="ain-Latn">an</i> in Shizunai (<Ref
-			k="refsing1986"
-		/>).
+		> progressive and <i lang="ain-Latn">kane an</i> durative. As with <i lang="ain-Latn"
+			>wa an</i
+		>, <A w="patek" gl="only" /> can intervene between <i lang="ain-Latn">kane</i> and <i
+			lang="ain-Latn">an</i
+		> in Shizunai (<Ref k="refsing1986" />).
 	</p>
 
 	<p>
@@ -542,9 +743,10 @@
 		(1) <i lang="ain-Latn">kor an</i> is subject to a person restriction unknown elsewhere in
 		Hokkaido — it cannot co-occur with first-person subjects, presumably because Tokachi <i
 			lang="ain-Latn">kor an</i
-		> encodes speaker-observed events, so <i lang="ain-Latn">kan an</i> is used instead as the
-		unmarked progressive (<Ref k="takahashi2022" p="§18.4" />); (2) <i lang="ain-Latn">tek an</i>
-		expresses resultant states of change verbs and states of relatively long duration alongside
+		> encodes speaker-observed events, so unmarked <i lang="ain-Latn">kan an</i> is used instead
+		with first-person subjects (<Ref k="takahashi2022" p="§18.4" />); (2) <i lang="ain-Latn"
+			>tek an</i
+		> expresses resultant states of change verbs and states of relatively long duration alongside
 		<i lang="ain-Latn">wa an</i> (<Ref k="nakagawa2024" p="448–449" />); and (3) a verb may be
 		juxtaposed directly with plural <i lang="ain-Latn">okay</i> without <i lang="ain-Latn">wa</i>
 		(<Ref k="nakagawa2024" p="520" />). In <strong>Abuta</strong>, <i lang="ain-Latn">wa okay</i>
@@ -554,12 +756,76 @@
 		/>). By contrast, <strong>Sakhalin Ainu</strong> uses <i lang="ain-Latn">kusu 'an</i> /
 		<i lang="ain-Latn">kusu okay</i> for progressive/durative (corresponding to Hokkaido <i
 			lang="ain-Latn">kor an</i
-		>), <i lang="ain-Latn">teh 'an</i> for resultant states, and bare <i lang="ain-Latn">an</i> for
-		imperfective (<Ref k="murasaki2025" p="33–34, 58, 69, 94" />; <Ref
-			k="bugaeva2022"
-			p="§20.6"
-		/>; <Ref k="takahashi2022" p="§18.3" />).
+		>), <i lang="ain-Latn">teh 'an</i> for perfective/resultant states, <i lang="ain-Latn"
+			>hV ne'an</i
+		> for ‘properly/securely done’, and bare <i lang="ain-Latn">an</i> for imperfective (<Ref
+			k="murasaki2025"
+			p="33–34, 58, 69, 94"
+		/>; <Ref k="bugaeva2022" p="§20.6" />; <Ref k="takahashi2022" p="§18.3" />).
 	</p>
+
+	<table>
+		<thead>
+			<tr>
+				<th>Dialect Area</th>
+				<th>Progressive</th>
+				<th>Resultative</th>
+				<th>Perfect / Mirative</th>
+				<th>Recent / Completive</th>
+				<th>Inchoative</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td><strong>Saru / Chitose</strong></td>
+				<td><i lang="ain-Latn">kor an</i> (<i lang="ain-Latn">kane an</i> = noteworthy)</td>
+				<td><i lang="ain-Latn">wa an</i></td>
+				<td><i lang="ain-Latn">aan / anan</i> (PL <i lang="ain-Latn">rokoka(y)</i>)</td>
+				<td><i lang="ain-Latn">nisa</i>; <i lang="ain-Latn">(wa) okere</i></td>
+				<td><i lang="ain-Latn">oasi</i> (Hidaka), <i lang="ain-Latn">etokus</i></td>
+			</tr>
+			<tr>
+				<td><strong>Horobetsu (Iburi)</strong></td>
+				<td><i lang="ain-Latn">kor an</i></td>
+				<td><i lang="ain-Latn">wa an</i>, <i lang="ain-Latn">kane an</i></td>
+				<td><i lang="ain-Latn">awan</i> (PL <i lang="ain-Latn">awokay, rokokay</i>)</td>
+				<td><i lang="ain-Latn">nisa</i>; <i lang="ain-Latn">(wa) okere</i></td>
+				<td><i lang="ain-Latn">heasi</i>, <i lang="ain-Latn">anke</i></td>
+			</tr>
+			<tr>
+				<td><strong>Shizunai / Samani</strong></td>
+				<td><i lang="ain-Latn">kane an</i>, <i lang="ain-Latn">kor an</i></td>
+				<td><i lang="ain-Latn">wa / hine / no / kane an</i></td>
+				<td><i lang="ain-Latn">haw'an</i> (Shizunai)</td>
+				<td>No <i lang="ain-Latn">nisa</i>; <i lang="ain-Latn">(wa) okere / okerpa</i></td>
+				<td>No <i lang="ain-Latn">oasi/heasi</i>; <i lang="ain-Latn">wa ek</i>, <i lang="ain-Latn">kusu ki</i></td>
+			</tr>
+			<tr>
+				<td><strong>Ishikari</strong></td>
+				<td><i lang="ain-Latn">kor an</i></td>
+				<td><i lang="ain-Latn">wa an</i>, <i lang="ain-Latn">kane an</i>, <i lang="ain-Latn">kan an</i></td>
+				<td>—</td>
+				<td><i lang="ain-Latn">(wa) okere</i></td>
+				<td>—</td>
+			</tr>
+			<tr>
+				<td><strong>Tokachi</strong></td>
+				<td><i lang="ain-Latn">kan an</i> (unmarked); <i lang="ain-Latn">kor an</i> (non-1st person)</td>
+				<td><i lang="ain-Latn">wa an</i>, <i lang="ain-Latn">tek an</i></td>
+				<td><i lang="ain-Latn">awan</i>, <i lang="ain-Latn">hawan</i></td>
+				<td><i lang="ain-Latn">(wa) okere</i></td>
+				<td>—</td>
+			</tr>
+			<tr>
+				<td><strong>Sakhalin (contrast)</strong></td>
+				<td><i lang="ain-Latn">kusu 'an / okay</i></td>
+				<td><i lang="ain-Latn">teh 'an</i></td>
+				<td>—</td>
+				<td><i lang="ain-Latn">hemaka</i>; <i lang="ain-Latn">wa 'isam</i></td>
+				<td><i lang="ain-Latn">kusu kara</i></td>
+			</tr>
+		</tbody>
+	</table>
 
 	<p>
 		In addition to <i lang="ain-Latn">an</i>, the existential-appearance predicate <i
@@ -587,7 +853,7 @@
 	<p>
 		Completion and anteriority are expressed by four distinct constructions: the exhaustive
 		completive <i lang="ain-Latn">wa isam</i>, the terminative <i lang="ain-Latn">(wa) okere</i>,
-		the perfective/anterior particle <i lang="ain-Latn">a</i> (paired with perfect/mirative
+		the perfective/anterior auxiliary <i lang="ain-Latn">a</i> (paired with perfect/mirative
 		<i lang="ain-Latn">aan</i>/<i lang="ain-Latn">awan</i>), and the recent perfect <i
 			lang="ain-Latn">nisa</i
 		>.
@@ -598,15 +864,16 @@
 		plus the negative existential verb <A w="isam" gl="not exist, be gone" />, <i lang="ain-Latn"
 			>wa isam</i
 		> marks completion that exhausts a process or results in the disappearance, departure, death,
-		or destruction of the intransitive subject or transitive object ‹consensus› (<Ref
+		breakage, or destruction of the intransitive subject or transitive object ‹consensus› (<Ref
 			k="refsing1986"
 			p="192"
-		/>; <Ref k="sato2008" p="342, 356" />; <Ref k="yoshikawa2022" p="§19.2" />; Sakhalin <Ref
-			k="murasaki2025"
-			p="37, 59"
-		/>). The adverb <A w="oar" gl="completely" /> may be inserted to yield <i lang="ain-Latn"
+		/>; <Ref k="sato2008" p="88, 145, 342, 356" />; <Ref k="yoshikawa2022" p="§19.2" />; <Ref
+			k="bugaeva2012"
+			p="494–495"
+		/>; Sakhalin <Ref k="bugaeva2022" p="§20.6" />; <Ref k="murasaki2025" p="37, 59" />). The
+		adverb <A w="oar" gl="completely" /> may be inserted to yield <i lang="ain-Latn"
 			>wa oar isam</i
-		> (<Ref k="sato2008" p="342, 358" />).
+		> (<Ref k="sato2008" p="88, 342, 358" />).
 	</p>
 
 	<p>
@@ -643,36 +910,136 @@
 		place="Kawakami Matsuko, uwepeker 8 (part 2) [aa-irc/007#438]"
 	/>
 
+	<Ex
+		m="caricari wa isam ru-we ne kuni a=ramu kor"
+		g="be.scattered CONJ be.gone track-POSS COP COMP 4.A=think while"
+		tr="(while she was) thinking that (things) had been scattered and vanished,"
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, uwepeker 9 [aa-irc/009#127]"
+	/>
+
 	<p>
 		<strong>Terminative <i lang="ain-Latn">(wa) okere / okerpa</i>.</strong> Completed action
 		(‘finish doing’) is marked by <A w="okere" gl="finish (SG)" /> / <i lang="ain-Latn">okerpa</i>
-		‘finish (PL)’, usually preceded by <i lang="ain-Latn">wa</i> (or <i lang="ain-Latn">hine</i> in Shizunai)
-		but also able to attach directly to the main verb (<Ref k="refsing1986" p="195, 242" />). In
-		Sakhalin Ainu, the corresponding completive auxiliary is <i lang="ain-Latn">hemaka</i> (<Ref
+		‘finish (PL)’ (<Ref k="kindaichi1936" />; <Ref k="shibatani1990" />; <Ref
+			k="sato2008"
+			p="85"
+		/>; <Ref k="refsing1986" p="195, 242" />). Scholars differ on how <i lang="ain-Latn"
+			>wa isam</i
+		> and <i lang="ain-Latn">wa okere</i> are classified ‹contested›: whereas Chiri groups both
+		under perfective aspect (<i lang="ja-Latn">kanryōtai</i>), <Ref k="refsing1986" p="32, 195" />
+		separates <em>perfective</em> <i lang="ain-Latn">wa isam</i> (disappearance of an entity) from
+		<em>completed</em> <i lang="ain-Latn">wa okere</i> (completion of a planned or expected action
+		itself). In addition, <i lang="ain-Latn">wa</i>-linked <i lang="ain-Latn">wa okere</i> (and
+		<i lang="ain-Latn">wa oman</i>) coexist with bare auxiliary <i lang="ain-Latn">okere</i> (and
+		<i lang="ain-Latn">oman</i>): the <i lang="ain-Latn">wa</i>-linked variants are marked forms
+		that often convey a special modal nuance of regret, lament, or an undesired change of state,
+		whereas bare <i lang="ain-Latn">okere</i> and <i lang="ain-Latn">oman</i> carry no such
+		nuance (<Ref k="takahashi2022" p="§18.2" />; <Ref k="sato2008" p="89" />). Completion can also
+		be expressed periphrastically with <i lang="ain-Latn">okake an</i> (from <i lang="ain-Latn"
+			>okake</i
+		> ‘traces after completion’; <Ref k="sato2008" p="348" />). In Sakhalin Ainu, the corresponding
+		completive auxiliary is <i lang="ain-Latn">hemaka</i> (<Ref
 			k="murasaki2025"
 			p="36, 44, 69, 94"
-		/>).
+		/>), while older Sakhalin speech also attests adnominal <i lang="ain-Latn">'an</i> for
+		completion (<Ref k="murasaki2025" p="37" />).
 	</p>
 
 	<p>
-		<strong>Perfective <i lang="ain-Latn">a</i>, perfect/mirative <i lang="ain-Latn">aan</i>, and
-			recent perfect <i lang="ain-Latn">nisa</i>.</strong> The auxiliary particle <i
+		<strong>Perfective <i lang="ain-Latn">a</i> (plural <i lang="ain-Latn">rok</i>).</strong>
+		Etymologically a grammaticalized form of the intransitive verb <i lang="ain-Latn">a</i> (SG) /
+		<i lang="ain-Latn">rok</i> (PL) ‘to sit’ (<Ref k="kindaichi1936" />; <Ref
+			k="shibatani1990"
+		/>; <Ref k="nakagawa2024" p="306" />; <Ref k="yoshikawa2022" p="§19.1" />), the auxiliary
+		<i lang="ain-Latn">a</i> (plural <i lang="ain-Latn">rok</i>) also appears proclitically in
+		conjunctive particles such as <i lang="ain-Latn">aciki, aike, ayne, akusu</i>, and <i
+			lang="ain-Latn">awa</i
+		> (<Ref k="kindaichi1936" />). Unlike <A w="rusuy" />, <i lang="ain-Latn">a</i> never
+		incorporates into the preceding verb stem to host personal affixes (*<i lang="ain-Latn"
+			>ek-a=an</i
+		>; <Ref k="nakagawa2024" p="294" />). In ordinary declarative clauses it almost never stands
+		sentence-finally on its own, instead preceding final <i lang="ain-Latn">wa</i>, a conjunction,
+		or a nominalizer (especially the scene- or topic-shifting connector <i lang="ain-Latn">a p</i>),
+		though it may stand sentence-finally in interrogatives (<Ref k="sato2008" p="79, 188" />; <Ref
+			k="nakagawa2024"
+			p="516"
+		/>; <Ref k="yoshikawa2022" p="§19.4" />). It cannot precede <i lang="ain-Latn">kor</i> unless
+		reduplicated (<Ref k="sato2008" p="334" />), and because it denotes actional perfect it does
+		not co-occur with negated verbs, which instead require a stative perfect pair-verb construction
+		(<Ref k="bugaeva2012" p="492–493" />).
+	</p>
+
+	<p>
+		Functionally, <i lang="ain-Latn">a</i> attaches both to change-of-state verbs and to action
+		verbs lacking a direct resultant state (such as <i lang="ain-Latn">e</i> ‘eat’ and <i
+			lang="ain-Latn">hawean</i
+		> ‘say’), supplying the indirect action-perfect that <i lang="ain-Latn">wa an</i> cannot
+		express (<Ref k="sato2008" p="187, 198, 201" />). Its exact semantic label is debated
+		‹contested›: <Ref k="kindaichi1936" />, <Ref k="shibatani1990" />, <Ref
+			k="sato2008"
+			p="78, 187, 292"
+		/>, <Ref k="bugaeva2012" p="492–493" />, <Ref k="nakagawa2024" p="306" />, and <Ref
+			k="yoshikawa2022"
+			p="§19.4–19.5"
+		/> treat <i lang="ain-Latn">a</i> as perfective, anterior, or relative past — presenting a
+		completed situation disconnected from speech time, often as a contrasting background or with
+		direct evidential certainty and recall. By contrast, <Ref k="refsing1986" p="32, 192, 199" />
+		interprets the rare Shizunai tokens of <i lang="ain-Latn">a</i> as a <em>durative</em> mode of
+		action (weak when single; prolonged and impatient when repeated as <i lang="ain-Latn"
+			>V a V a</i
+		>, often followed by <i lang="ain-Latn">ayne</i> with optional dropping of the second <i
 			lang="ain-Latn">a</i
-		> marks perfective/anterior completion, including indirect results of action verbs that
-		cannot take <i lang="ain-Latn">wa an</i> (<Ref k="sato2008" p="201" />; <Ref
+		>, and iterative with punctual verbs). Across Hokkaido, reduplicated <i lang="ain-Latn"
+			>~ a ~ a</i
+		> (plural <i lang="ain-Latn">~ rok ~ rok</i>) expresses continuous, intense, or repeated
+		action and permits following <i lang="ain-Latn">kor</i> (<Ref k="kindaichi1936" />; <Ref
 			k="nakagawa2024"
-			p="305"
-		/>). Repeated <i lang="ain-Latn">=an a =an a</i> expresses iterated past action (<Ref
-			k="nakagawa2024"
-			p="307"
-		/>). <Ref k="yoshikawa2022" p="§19.5" /> aligns the contrast between <i lang="ain-Latn">a</i>
-		(perfective, direct evidence) and <i lang="ain-Latn">aan</i> (Horobetsu <i lang="ain-Latn"
-			>awan</i
-		>; perfect, indirect/mirative evidence; <Ref k="chiri1942" p="158" />; <Ref
+			p="306–307"
+		/>; <Ref k="sato2008" p="61, 79, 334" />).
+	</p>
+
+	<p>
+		<strong>Perfect and mirative <i lang="ain-Latn">aan</i> (plural <i lang="ain-Latn"
+				>rokoka / rokokay</i
+			>) and recent perfect <i lang="ain-Latn">nisa</i>.</strong> Composed historically of
+		<i lang="ain-Latn">a</i> + existential <i lang="ain-Latn">an</i> (with plural <i
+			lang="ain-Latn">rok-oka</i
+		> / <i lang="ain-Latn">rok-okay</i> reflecting <i lang="ain-Latn">rok</i> + <i lang="ain-Latn"
+			>oka(y)</i
+		>), <i lang="ain-Latn">aan</i> varies phonologically across dialects: Chitose <i
+			lang="ain-Latn">anan</i
+		> (used almost exclusively in Nabe Shirasawa’s narratives, and combinable with plural as <i
+			lang="ain-Latn">rokoka anan</i
+		> without semantic shift), Horobetsu and Tokachi <i lang="ain-Latn">awan</i> (Horobetsu plural
+		<i lang="ain-Latn">awokay</i> / <i lang="ain-Latn">rokokay</i>), Tokachi <i lang="ain-Latn"
+			>hawan</i
+		>, and Shizunai <i lang="ain-Latn">haw'an</i> (<Ref k="chiri1942" p="158" />; <Ref
 			k="yoshikawa2018"
 			p="4"
-		/>) with the opposition between bare verbs and <i lang="ain-Latn">wa an</i>. The auxiliary
-		<A w="nisa" /> marks a recent perfect (<Ref k="nakagawa2024" p="311" />).
+		/>; <Ref k="yoshikawa2022" p="§19.1, §19.4" />; <Ref k="nakagawa2024" p="307" />). <Ref
+			k="yoshikawa2022"
+			p="§19.4–19.5"
+		/> demonstrates that <i lang="ain-Latn">a</i> and <i lang="ain-Latn">aan</i> form a systematic
+		two-dimensional opposition parallel to bare verbs versus <i lang="ain-Latn">wa an</i>: <i
+			lang="ain-Latn">a</i
+		> marks perfective aspect and direct evidentiality, whereas <i lang="ain-Latn">aan</i> marks
+		perfect aspect (spanning past and present via <i lang="ain-Latn">an</i>) together with
+		indirect evidentiality and mirative realization (‘it turned out that…’; see also <Ref
+			k="hirosawa2026"
+		/> and <Xr ch="modality-and-evidentiality" />). The evidential frame <i lang="ain-Latn"
+			>ruwe ne</i
+		> may follow <i lang="ain-Latn">aan</i> (<Ref k="hirosawa2026" />). The recent perfect
+		auxiliary <A w="nisa" /> marks an event already realized immediately prior to the reference
+		point (<Ref k="kindaichi1936" />; <Ref k="sato2008" p="84" />; <Ref
+			k="nakagawa2024"
+			p="311, 436"
+		/>); although intrinsic auxiliaries other than <i lang="ain-Latn">rusuy</i> rarely
+		incorporate, <i lang="ain-Latn">nisa</i> is attested incorporated into a complex verb (<i
+			lang="ain-Latn">sakekunisa=an</i
+		>; <Ref k="nakagawa2024" p="491" />). Shizunai Ainu lacks <i lang="ain-Latn">nisa</i> entirely
+		(<Ref k="refsing1986" p="46, 192" />).
 	</p>
 
 	<Ex
@@ -703,6 +1070,15 @@
 	/>
 
 	<Ex
+		m="mokor=an aan ru-we ne akusu"
+		g="sleep=4.S PRF.MIR track-POSS COP when"
+		tr="when it turned out that I had fallen asleep,"
+		cite="biratori1969"
+		dial="SAR"
+		place="Kimura Kimi, uwepeker [biratori/021/004#82]"
+	/>
+
+	<Ex
 		m="Penanpe kamuy poho ne awan"
 		g="Penanpe deity child COP PRF.MIR"
 		tr="Penanpe was, surprisingly, the child of a deity."
@@ -720,21 +1096,53 @@
 	/>
 </S>
 
-<S t="Phasal, Iterative, and Aktionsart Suffixes" id="phasal-iterative-aktionsart">
+<S t="Phasal, Iterative, Evaluative, and Aktionsart Constructions" id="phasal-iterative-aktionsart">
 	<p>
-		Beyond existential and completive auxiliaries, Hokkaido Ainu encodes iterativity, inceptivity,
-		and fine-grained event contour through both postverbal auxiliaries and bound verbal suffixes.
+		Beyond existential and completive auxiliaries, Hokkaido Ainu encodes phase onset, imminence,
+		iterativity, tempo, degree of execution, and fine-grained event contour through postverbal
+		auxiliaries, light nouns, reduplication, and bound derivational suffixes.
 	</p>
 
 	<p>
-		<strong>Iterative <A w="ranke" />.</strong> The morpheme <i lang="ain-Latn">ranke</i>
-		expresses repetition of an action at intervals in both Saru and Shizunai, but differs in
-		syntactic category: in Saru it functions as an auxiliary verb (combining with <i
-			lang="ain-Latn">kor oka</i
-		>), whereas in Shizunai it functions as a conjunctionalizer (<Ref
+		<strong>Inchoative and imminent markers.</strong> Onset of an event (‘begin to…’) is encoded
+		by <i lang="ain-Latn">oasi</i> in Hidaka (analyzed etymologically as <i lang="ain-Latn">o-</i>
+		‘hip’ + <i lang="ain-Latn">asi</i> ‘stand/arise’; <Ref k="kindaichi1936" />; <Ref
+			k="shibatani1990"
+		/>) and <i lang="ain-Latn">heasi</i> in Iburi (<Ref k="kindaichi1936" />). Neither form occurs
+		in Shizunai, which instead uses <i lang="ain-Latn">wa ek</i> for inchoative onset and <i
+			lang="ain-Latn">kusu ki</i
+		> for incipient action (‘be about to’, permitting any grammatical person; <Ref
 			k="refsing1986"
-			p="199, 246"
-		/>; <Ref k="nakagawa2024" p="312" />).
+			p="206–207"
+		/>; see <Xr ch="modality-and-evidentiality" />). Imminence (‘on the verge of…’) is marked by
+		<i lang="ain-Latn">anki</i> (Hidaka), <i lang="ain-Latn">anke</i> (Iburi, often repeated as
+		<i lang="ain-Latn">anke anke</i>), <i lang="ain-Latn">etokus</i> (‘about to do’), and <i
+			lang="ain-Latn">etokoyki</i
+		> (‘start/prepare to’; <Ref k="kindaichi1936" />; <Ref k="sato2008" p="192" />; <Ref
+			k="nakagawa2024"
+			p="435"
+		/>), while the light noun <i lang="ain-Latn">us-ke</i> marks an event ‘just now in progress’
+		(<Ref k="bugaeva2016" />). In Sakhalin Ainu, <i lang="ain-Latn">kusu kara</i> similarly marks
+		an imminent or planned action (<Ref k="murasaki2025" p="34" />).
+	</p>
+
+	<p>
+		<strong>Iterative <A w="ranke" /> and reduplication.</strong> The morpheme <i lang="ain-Latn"
+			>ranke</i
+		> expresses repeated or alternating actions occurring at intervals across Hokkaido and
+		Sakhalin (<Ref k="kindaichi1936" />; <Ref k="sato2008" p="85" />; <Ref
+			k="nakagawa2024"
+			p="311–312"
+		/>; <Ref k="murasaki2025" p="32, 54, 94, 97" />), but differs in syntactic category: in Saru
+		it functions as an auxiliary verb (combining with <i lang="ain-Latn">kor oka</i>), whereas in
+		Shizunai it belongs to the class of conjunctionalizers (<Ref k="refsing1986" p="199, 246" />;
+		<Ref k="nakagawa2024" p="312" />). Lexical iterativity is also formed by partial or full root
+		reduplication, such as <i lang="ain-Latn">kere</i> ‘touch’ → <i lang="ain-Latn">kerekere</i>
+		‘touch repeatedly’ (<Ref k="sato2008" p="241" />; <Ref k="nakagawa2024" p="439" />); Sakhalin
+		Ainu additionally uses the verbal suffix <i lang="ain-Latn">-pa</i> for iterative aspect (<Ref
+			k="bugaeva2022"
+			p="§20.6"
+		/>).
 	</p>
 
 	<Ex
@@ -747,18 +1155,59 @@
 	/>
 
 	<p>
-		<strong>Incipient <i lang="ain-Latn">kusu ki</i>.</strong> In Shizunai Ainu, <i
-			lang="ain-Latn">kusu ki</i
-		> not only encodes speaker intention (see <Xr ch="modality-and-evidentiality" />) but also
-		marks incipient action (‘be about to’), in which function it permits any grammatical person
-		as subject (<Ref k="refsing1986" p="206–207" />).
+		<strong>Mode-of-action, evaluative, and dynamic auxiliaries.</strong> Several postverbal
+		auxiliaries qualify how a process is executed (<Ref k="refsing1986" p="199" />; <Ref
+			k="nakagawa2024"
+			p="312"
+		/>; <Ref k="sato2008" p="86" />): <i lang="ain-Latn">tek</i> expresses brisk, brief execution
+		in Saru and Chitose (where elsewhere <i lang="ain-Latn">tek</i> is a conjunctive particle);
+		<i lang="ain-Latn">kaspa</i> marks excess beyond what is reasonable; <i lang="ain-Latn"
+			>niwkes</i
+		> and <i lang="ain-Latn">orakse</i> mark defective execution (<i lang="ain-Latn">niwkes</i>
+		when part of a process is left undone, <i lang="ain-Latn">orakse</i> adding subject
+		dissatisfaction); <i lang="ain-Latn">moyre</i> and <i lang="ain-Latn">tunas</i> mark slow and
+		quick tempo; and <i lang="ain-Latn">ayne</i> expresses resultative culmination. Dynamic
+		ability is encoded by the postverbal transitive auxiliary pair <A w="easkay" gl="can" /> and
+		suppletive negative <A w="eaykap" gl="cannot" /> (see <Xr ch="negation-and-polarity" />; cf.
+		Sakhalin <i lang="ain-Latn">ka 'esinka</i> ‘hard to ~’, <Ref k="murasaki2025" p="94" />).
 	</p>
+
+	<Ex
+		m="aoka ka sikunu=an easkay pe ne na"
+		g="we even survive=4.S be.able NMLZ COP FIN"
+		tr="We too can survive."
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, uwepeker 8 (part 2) [aa-irc/007#127]"
+	/>
+
+	<Ex
+		m="soyne=an ka eaykap kusu"
+		g="go.out=4.S even be.unable because"
+		tr="because I cannot go outside,"
+		cite="ilcaa1976"
+		dial="SAR"
+		place="Kawakami Matsuko, uwepeker 7 [aa-irc/005#48]"
+	/>
 
 	<p>
 		<strong>Bound Aktionsart suffixes.</strong> Classical descriptions (<Ref k="kindaichi1936" />;
 		<Ref k="shibatani1990" />) identify a closed set of derivational aspectual suffixes that
-		attach directly to verb stems to specify instantaneous, momentary, successive, durative, or
-		attenuative event contours:
+		attach directly to verb roots to form intransitive verbs specifying instantaneous, momentary,
+		successive, multitudinous, durative, intensive, or brief event contours (<Ref
+			k="nakagawa2024"
+			p="203, 439"
+		/>). Unlike grammatical aspect, these suffixes are lexically restricted rather than productive
+		across all verb roots (<Ref k="nakagawa2024" p="439" />); in Shizunai material, only <i
+			lang="ain-Latn">-kosanu</i
+		>, <i lang="ain-Latn">-tek</i>, and <i lang="ain-Latn">-ekatta</i> are attested, and only in a
+		few lexicalized items (<Ref k="refsing1986" p="32" />). In principle, durative <i
+			lang="ain-Latn">-natara</i
+		> attaches to consonant-final stems and <i lang="ain-Latn">-(h)itara</i> to vowel-final stems
+		(with exceptions such as <i lang="ain-Latn">matunitara</i> and <i lang="ain-Latn"
+			>tununitara</i
+		>; <Ref k="kindaichi1936" />; cf. <i lang="ain-Latn">homar-itara</i> ‘be intermittently hazy’
+		from <i lang="ain-Latn">homar</i> ‘be hazy’, <Ref k="sato2008" p="274" />).
 	</p>
 
 	<table>
@@ -774,8 +1223,8 @@
 			<tr>
 				<td><i lang="ain-Latn">-kosanu</i></td>
 				<td><i lang="ain-Latn">-kosanpa</i> / <i lang="ain-Latn">-kosampa</i></td>
-				<td>Instantaneous (sudden onset/completion)</td>
-				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" /></td>
+				<td>Instantaneous / single short-duration event</td>
+				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" />; <Ref k="nakagawa2024" p="203" /></td>
 			</tr>
 			<tr>
 				<td><i lang="ain-Latn">-osma</i> (<i lang="ain-Latn">-oshma</i>)</td>
@@ -784,22 +1233,34 @@
 				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" /></td>
 			</tr>
 			<tr>
+				<td><i lang="ain-Latn">-ekatta</i></td>
+				<td>—</td>
+				<td>Intensive / momentary (‘strongly, vigorously’)</td>
+				<td><Ref k="kindaichi1936" />; <Ref k="refsing1986" p="32" /></td>
+			</tr>
+			<tr>
 				<td><i lang="ain-Latn">-rototo</i>, <i lang="ain-Latn">-rototke</i></td>
 				<td>—</td>
 				<td>Successive</td>
 				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" /></td>
 			</tr>
 			<tr>
+				<td><i lang="ain-Latn">-atki</i></td>
+				<td>—</td>
+				<td>Multitudinous</td>
+				<td><Ref k="kindaichi1936" /></td>
+			</tr>
+			<tr>
 				<td><i lang="ain-Latn">-natara</i>, <i lang="ain-Latn">-(h)itara</i></td>
 				<td>—</td>
-				<td>Durative</td>
-				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" /></td>
+				<td>Durative / intermittent continuation</td>
+				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" />; <Ref k="sato2008" p="274" /></td>
 			</tr>
 			<tr>
 				<td><i lang="ain-Latn">-tek</i></td>
 				<td>—</td>
 				<td>Trivial / brief (‘a little bit’)</td>
-				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" /></td>
+				<td><Ref k="kindaichi1936" />; <Ref k="shibatani1990" />; <Ref k="refsing1986" p="32" /></td>
 			</tr>
 		</tbody>
 	</table>
@@ -809,28 +1270,38 @@
 	<p>
 		Because Hokkaido Ainu expresses aspectual and related predicate modifications through
 		<i lang="ain-Latn">wa</i>-linked pair-verb constructions, motion and perception verbs
-		participate in the same biclausal template as existential auxiliaries (see <Xr
-			ch="verb-structure-and-plurality"
-		/> for suppletive singular/plural motion stems and <Xr
-			ch="clause-linkage-subordination-and-nominalization"
-		/> for general <i lang="ain-Latn">wa</i> clause chaining). Motion verbs such as <A
-			w="ek"
-			gl="come (SG)"
-		/>, <A w="arpa" gl="go (SG)" />, <i lang="ain-Latn">payoka</i> ‘go around (PL)’, and <A
-			w="hosipi"
-			gl="return"
-		/> are lexically change-of-location predicates, so they regularly enter the <i lang="ain-Latn"
-			>kor an</i
-		> (in transit) versus <i lang="ain-Latn">wa an</i> (arrived) opposition (<Ref
-			k="nakagawa2024"
-			p="441"
-		/>; <Ref k="sato2008" p="312" />).
+		participate in the same biclausal template as existential auxiliaries (<Ref
+			k="takahashi2022"
+			p="§18.2"
+		/>; see <Xr ch="verb-structure-and-plurality" /> for suppletive singular/plural motion stems
+		and <Xr ch="clause-linkage-subordination-and-nominalization" /> for general <i lang="ain-Latn"
+			>wa</i
+		> clause chaining). Aspectual complex predicates combine conjunctive particles with motion
+		and terminative verbs including <i lang="ain-Latn">oman</i> ‘go’, <A w="ek" gl="come (SG)" />,
+		<A w="okere" gl="end" />, and <A w="isam" gl="not exist" /> (<Ref
+			k="takahashi2022"
+			p="§18.2"
+		/>). Motion verbs such as <i lang="ain-Latn">ek</i>, <A w="arpa" gl="go (SG)" />, <i
+			lang="ain-Latn">payoka</i
+		> ‘go around (PL)’, and <A w="hosipi" gl="return" /> are lexically change-of-location
+		predicates, so they regularly enter the <i lang="ain-Latn">kor an</i> (in transit) versus
+		<i lang="ain-Latn">wa an</i> (arrived) opposition (<Ref k="nakagawa2024" p="441" />; <Ref
+			k="sato2008"
+			p="312"
+		/>), while <i lang="ain-Latn">wa ek</i> serves as an inchoative onset marker in Shizunai (<Ref
+			k="refsing1986"
+		/>).
 	</p>
 
 	<p>
 		In parallel, <i lang="ain-Latn">wa inkar</i> (lit. ‘do and look’) functions as a conative or
 		experiential pair-verb construction (‘try doing and see’), mirroring the dual person-marking
 		syntax of existential aspect in non-imperative clauses (<Ref k="nakagawa2024" p="333, 422" />).
+		Non-verbal predicates headed by the equative copula <A w="ne" /> likewise accept postverbal
+		aspectual and modal auxiliaries such as perfective <i lang="ain-Latn">a</i>, perfect/mirative
+		<i lang="ain-Latn">aan</i>, and prospective <i lang="ain-Latn">kusu ne</i> (see <Xr
+			ch="simple-clauses-copulas-and-existentials"
+		/> and <Xr ch="negation-and-polarity" />).
 	</p>
 
 	<Ex

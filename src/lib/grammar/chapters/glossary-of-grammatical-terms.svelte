@@ -16,6 +16,16 @@
 
 <S t="A–D" id="a-d">
 	<dl class="glossary">
+		<dt id="ablative">Ablative</dt>
+		<dd>
+			The oblique spatial or source role (‘from, out of’) marked by the postposition
+			<i lang="ain-Latn">wa</i> (commonly following the bound locative noun
+			<i lang="ain-Latn">or</i> as <i lang="ain-Latn">or wa</i>), which also introduces the
+			backgrounded agent in impersonal/passive constructions. See
+			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" /> and
+			<Xr ch="valency-decreasing-voice" />.
+		</dd>
+
 		<dt id="affiliative-form">Affiliative form</dt>
 		<dd>
 			The morphologically marked stem of a noun—typically formed with <i lang="ain-Latn">-V</i>,
@@ -42,6 +52,33 @@
 			<Xr ch="person-marking-and-alignment" />.
 		</dd>
 
+		<dt id="allative">Allative</dt>
+		<dd>
+			The directional goal role (‘toward, into, to’) expressed by the postposition
+			<i lang="ain-Latn">un</i> (or <i lang="ain-Latn">en</i> in Tokachi and parts of eastern
+			Hokkaido), often attached to a locative noun such as <i lang="ain-Latn">or un</i>. See
+			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" /> and
+			<Xr ch="dialect-variation-and-comparative-ainu" />.
+		</dd>
+
+		<dt id="anaphoric-demonstrative">Anaphoric demonstrative</dt>
+		<dd>
+			A discourse-tracking determiner—principally <i lang="ain-Latn">nea</i> /
+			<i lang="ain-Latn">nean</i> / <i lang="ain-Latn">ne</i> ‘the aforementioned’—used to refer
+			back to a previously introduced referent rather than pointing to a physical location. See
+			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" /> and
+			<Xr ch="information-structure-and-discourse" />.
+		</dd>
+
+		<dt id="anticausative">Anticausative</dt>
+		<dd>
+			A valency-decreasing derivation or lexical-stem alternation (expressed by suffixes such as
+			<i lang="ain-Latn">-ke</i> or prefixes such as <i lang="ain-Latn">si-</i> and
+			<i lang="ain-Latn">ci-</i>) presenting a change of state as occurring spontaneously without
+			an expressed external causer. See <Xr ch="verb-structure-and-plurality" /> and
+			<Xr ch="valency-decreasing-voice" />.
+		</dd>
+
 		<dt id="antipassive">Antipassive</dt>
 		<dd>
 			The valency-decreasing verbal derivation marked by the prefix <i lang="ain-Latn">i-</i> (also
@@ -59,12 +96,38 @@
 			<Xr ch="valency-increasing-voice" />.
 		</dd>
 
+		<dt id="applicative-stacking">Applicative stacking</dt>
+		<dd>
+			The co-occurrence of two or more applicative prefixes on a single verb stem—such as
+			<i lang="ain-Latn">e-ko-</i> or <i lang="ain-Latn">o-ko-</i>—to promote multiple oblique
+			participants (e.g. an instrument and an addressee) into the verbal argument frame, especially
+			productive in elevated and ritual registers. See <Xr ch="valency-increasing-voice" /> and
+			<Xr ch="annotated-texts" />.
+		</dd>
+
 		<dt id="argument">Argument</dt>
 		<dd>
 			A core participant (S, A, or O) licensed by a predicate’s valency and eligible for
 			personal-affix indexing on the verb, regardless of whether an overt noun phrase is expressed
 			in the clause. See <Xr ch="verb-structure-and-plurality" /> and
 			<Xr ch="simple-clauses-copulas-and-existentials" />.
+		</dd>
+
+		<dt id="aspect">Aspect</dt>
+		<dd>
+			The grammatical encoding of an event’s internal temporal contour—such as progressive
+			(<i lang="ain-Latn">kor an</i>), resultative (<i lang="ain-Latn">wa an</i>), perfect/anterior
+			(<i lang="ain-Latn">a</i>, <i lang="ain-Latn">rok</i>), phasal, and iterative—which carries
+			primary temporal framing in a tenseless verb system. See
+			<Xr ch="tense-aspect-and-auxiliaries" />.
+		</dd>
+
+		<dt id="associative-plural">Associative plural</dt>
+		<dd>
+			A plural construction formed with <i lang="ain-Latn">utar</i> (and its affiliative
+			<i lang="ain-Latn">utari</i>) denoting a focal human referent together with their companions,
+			family, or group, as well as a general human collective marker. See
+			<Xr ch="nouns-and-the-noun-phrase" />.
 		</dd>
 
 		<dt id="bound-noun">Bound noun</dt>
@@ -76,6 +139,16 @@
 			<i lang="ain-Latn">humi</i>, <i lang="ain-Latn">hi</i>, <i lang="ain-Latn">pe</i>). See
 			<Xr ch="nouns-and-the-noun-phrase" /> and
 			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" />.
+		</dd>
+
+		<dt id="causal-concessive-conditional">Causal, concessive, and conditional clauses</dt>
+		<dd>
+			Adverbial subordinate clauses headed by clause-final subordinators: causal/purposive
+			<i lang="ain-Latn">kusu</i> ‘because, in order to’, concessive
+			<i lang="ain-Latn">yakka</i> ‘even if, although’, and conditional
+			<i lang="ain-Latn">yak</i> / <i lang="ain-Latn">yakne</i> / <i lang="ain-Latn">yakun</i> (and
+			regional <i lang="ain-Latn">cik</i>) ‘if, when’. See
+			<Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
 		<dt id="causative">Causative</dt>
@@ -94,6 +167,14 @@
 			across discourse stretches. See <Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
+		<dt id="cleft-construction">Cleft construction</dt>
+		<dd>
+			A focus-marking bi-clausal or nominalized construction in which a presupposed proposition is
+			packaged with a formal noun (<i lang="ain-Latn">pe</i>, <i lang="ain-Latn">hi</i>,
+			<i lang="ain-Latn">ruwe</i>) and predicated against the focused constituent via the copula
+			<i lang="ain-Latn">ne</i>. See <Xr ch="information-structure-and-discourse" />.
+		</dd>
+
 		<dt id="clusivity">Clusivity</dt>
 		<dd>
 			The grammatical distinction within first-person plural between exclusive (speaker and others,
@@ -101,6 +182,34 @@
 			<i lang="ain-Latn">un=</i>) and inclusive (speaker and addressee, encoded by the fourth-person
 			series <i lang="ain-Latn">a=</i>, <i lang="ain-Latn">=an</i>, <i lang="ain-Latn">i=</i>). See
 			<Xr ch="person-marking-and-alignment" />.
+		</dd>
+
+		<dt id="coda-r-assimilation">Coda-r assimilation</dt>
+		<dd>
+			A pervasive morphophonological sandhi process in which syllable-final
+			<i lang="ain-Latn">/r/</i> assimilates to a following coronal nasal (<i lang="ain-Latn">/n/</i>)
+			or obstruent (<i lang="ain-Latn">/t/</i>, <i lang="ain-Latn">/c/</i>,
+			<i lang="ain-Latn">/s/</i>), producing geminate surface sequences such as
+			<i lang="ain-Latn">nn</i>, <i lang="ain-Latn">tt</i>, and <i lang="ain-Latn">ss</i>. See
+			<Xr ch="morphophonology-and-sandhi" />.
+		</dd>
+
+		<dt id="comitative">Comitative</dt>
+		<dd>
+			The accompaniment role (‘with, together with’), expressed by the postposition/verb
+			<i lang="ain-Latn">tura</i> / <i lang="ain-Latn">turano</i> or promoted to core object status
+			by the applicative prefix <i lang="ain-Latn">ko-</i>. See
+			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" /> and
+			<Xr ch="valency-increasing-voice" />.
+		</dd>
+
+		<dt id="complement-clause">Complement clause</dt>
+		<dd>
+			A clause functioning as an argument of a matrix predicate (such as speech, cognition, or
+			perception verbs), introduced either by the quotative particle <i lang="ain-Latn">sekor</i>,
+			the modal complementizer <i lang="ain-Latn">kuni</i>, or nominalization with a formal noun
+			(<i lang="ain-Latn">hi</i>, <i lang="ain-Latn">ruwe</i>, <i lang="ain-Latn">hawe</i>). See
+			<Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
 		<dt id="concept-form">Concept form</dt>
@@ -118,6 +227,22 @@
 			the object slot. See <Xr ch="simple-clauses-copulas-and-existentials" />.
 		</dd>
 
+		<dt id="deontic-epistemic">Deontic and epistemic modality</dt>
+		<dd>
+			Modal distinctions contrasting obligation, propriety, or necessity (deontic, e.g.
+			<i lang="ain-Latn">kuni</i>, <i lang="ain-Latn">pe ne</i>) with the speaker’s assessment of
+			likelihood or inference (epistemic, e.g. <i lang="ain-Latn">nankor</i> ‘probably’,
+			<i lang="ain-Latn">kusu ne</i> ‘will/be going to’). See
+			<Xr ch="modality-and-evidentiality" />.
+		</dd>
+
+		<dt id="desiderative">Desiderative</dt>
+		<dd>
+			The volitional modal construction formed with the auxiliary <i lang="ain-Latn">rusuy</i>
+			‘want to’ following a main verb stem, which preserves the valency and person-marking frame of
+			the lexical verb. See <Xr ch="modality-and-evidentiality" />.
+		</dd>
+
 		<dt id="direct-inverse">Direct/inverse and person hierarchy</dt>
 		<dd>
 			Asymmetric indexing of A and O when both arguments of a transitive verb are speech-act
@@ -125,6 +250,15 @@
 			<i lang="ain-Latn">eci=</i> for first-person acting on second-person and the use of
 			fourth-person forms in certain dialects to avoid direct second-on-first combinations. See
 			<Xr ch="person-marking-and-alignment" />.
+		</dd>
+
+		<dt id="ditransitive">Ditransitive / double-object construction</dt>
+		<dd>
+			A three-argument clause headed by a lexical ditransitive verb (such as
+			<i lang="ain-Latn">kore</i> ‘give’, <i lang="ain-Latn">epakasnu</i> ‘teach’) or a derived
+			causative/applicative stem in which both recipient and theme are unmarked core objects
+			(secundative indexing typically tracks the animate recipient on the verb). See
+			<Xr ch="verb-structure-and-plurality" /> and <Xr ch="person-marking-and-alignment" />.
 		</dd>
 	</dl>
 </S>
@@ -140,6 +274,14 @@
 			See <Xr ch="modality-and-evidentiality" />.
 		</dd>
 
+		<dt id="existential-locative">Existential and locative predication</dt>
+		<dd>
+			Clauses asserting existence or spatial location using the suppletive verbs
+			<i lang="ain-Latn">an</i> (singular) and <i lang="ain-Latn">oka(y)</i> (plural), negated by
+			the lexical negative existential <i lang="ain-Latn">isam</i> ‘not exist, be absent’. See
+			<Xr ch="simple-clauses-copulas-and-existentials" /> and <Xr ch="negation-and-polarity" />.
+		</dd>
+
 		<dt id="external-possession">External possession</dt>
 		<dd>
 			A construction in which the possessor of a body part or possessed item is encoded as a core
@@ -147,6 +289,14 @@
 			incorporation with possessor stranding or an applicative prefix. See
 			<Xr ch="possession-and-affiliative-morphology" /> and
 			<Xr ch="noun-incorporation-and-quasi-incorporation" />.
+		</dd>
+
+		<dt id="focus-particle">Focus particle</dt>
+		<dd>
+			A post-constituent particle highlighting scalar, restrictive, additive, or emphatic
+			prominence, including <i lang="ain-Latn">ka</i> ‘also, even’, <i lang="ain-Latn">patek</i>
+			‘only’, <i lang="ain-Latn">poka</i> ‘at least’, and <i lang="ain-Latn">tap</i> /
+			<i lang="ain-Latn">tapan</i>. See <Xr ch="information-structure-and-discourse" />.
 		</dd>
 
 		<dt id="formal-noun">Formal noun</dt>
@@ -171,6 +321,15 @@
 			<Xr ch="valency-decreasing-voice" />.
 		</dd>
 
+		<dt id="glide-epenthesis">Glide epenthesis</dt>
+		<dd>
+			The automatic insertion of a palatal (<i lang="ain-Latn">y</i>) or labiovelar
+			(<i lang="ain-Latn">w</i>) glide to resolve vowel hiatus across morpheme or word boundaries
+			(e.g. after high vowels <i lang="ain-Latn">i</i>, <i lang="ain-Latn">u</i> before a
+			vowel-initial suffix or clitic). See <Xr ch="segmental-phonology-and-phonotactics" /> and
+			<Xr ch="morphophonology-and-sandhi" />.
+		</dd>
+
 		<dt id="head-final">Head-final syntax</dt>
 		<dd>
 			A constituent-order profile in which grammatical heads follow their dependents: SOV clause
@@ -188,6 +347,41 @@
 			<Xr ch="person-marking-and-alignment" />.
 		</dd>
 
+		<dt id="honorific-register">Honorific and polite register</dt>
+		<dd>
+			Pragmatic strategies expressing deference toward elders, respected addressees, or deities,
+			including second-person honorific use of fourth-person <i lang="ain-Latn">a=</i> /
+			<i lang="ain-Latn">=an</i>, the polite imperative <i lang="ain-Latn">yan</i>, and formal
+			predicates such as <i lang="ain-Latn">tapan</i>. See
+			<Xr ch="person-marking-and-alignment" /> and
+			<Xr ch="registers-oral-poetics-and-pragmatics" />.
+		</dd>
+
+		<dt id="hortative-optative">Hortative and optative</dt>
+		<dd>
+			Directive and wish-expressing sentence types: hortatives (‘let us…’) typically combine
+			inclusive fourth-person marking with final <i lang="ain-Latn">ro</i>, while optatives and
+			polite wishes use conditional/evaluative frames such as <i lang="ain-Latn">yakne pirka</i>
+			or final <i lang="ain-Latn">wa</i> / <i lang="ain-Latn">kusu</i>. See
+			<Xr ch="sentence-types-questions-and-commands" />.
+		</dd>
+
+		<dt id="iambic-foot">Iambic foot</dt>
+		<dd>
+			The default prosodic template governing pitch-accent placement in accented Hokkaido dialects:
+			accent falls on the initial syllable if it is heavy (CVC), and on the second syllable if the
+			initial syllable is light (CV), subject to lexical exceptions. See
+			<Xr ch="prosody-and-pitch-accent" />.
+		</dd>
+
+		<dt id="ideophone">Ideophone / mimetic expression</dt>
+		<dd>
+			A sound-symbolic or expressive stem—frequently reduplicated or combined with verbs of sound
+			and appearance such as <i lang="ain-Latn">hum</i> or <i lang="ain-Latn">se</i>—depicting
+			sensory, acoustic, or kinetic impressions. See <Xr ch="morphophonology-and-sandhi" /> and
+			<Xr ch="word-classes-and-word-formation" />.
+		</dd>
+
 		<dt id="impersonal-passive">Impersonal / passive</dt>
 		<dd>
 			The construction in which transitive fourth-person <i lang="ain-Latn">a=</i> /
@@ -196,6 +390,31 @@
 				>or wa</i
 			>). Whether this construction is best analyzed as an impersonal active or a passive voice is
 			an active theoretical debate. See <Xr ch="valency-decreasing-voice" />.
+		</dd>
+
+		<dt id="inonno-itak">Inonno itak (ritual prayer)</dt>
+		<dd>
+			Formal chanted prayers addressed directly to deities (<i lang="ain-Latn">kamuy</i>) during
+			ceremonies, characterized by direct first-person singular <i lang="ain-Latn">ku=</i> address,
+			elevated vocabulary, stacked applicatives, and respectful closing formulae. See
+			<Xr ch="registers-oral-poetics-and-pragmatics" /> and <Xr ch="annotated-texts" />.
+		</dd>
+
+		<dt id="instrumental">Instrumental</dt>
+		<dd>
+			The role of tool, means, or material (‘with, by means of’), marked either by the postposition
+			<i lang="ain-Latn">ani</i> or promoted to direct object status by the applicative prefix
+			<i lang="ain-Latn">e-</i>. See <Xr ch="pronouns-demonstratives-numerals-and-postpositions" />
+			and <Xr ch="valency-increasing-voice" />.
+		</dd>
+
+		<dt id="internally-headed-relative">Internally-headed relative clause</dt>
+		<dd>
+			A relativization analysis proposed for certain clauses nominalized by
+			<i lang="ain-Latn">hi</i> or <i lang="ain-Latn">pe</i> in which the semantic head noun
+			appears inside the modifying clause rather than following it; its boundary with ordinary
+			event nominalization is debated in Ainu syntax. See
+			<Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
 		<dt id="interrogative">Interrogative (polar vs. content question)</dt>
@@ -207,12 +426,38 @@
 			See <Xr ch="sentence-types-questions-and-commands" />.
 		</dd>
 
+		<dt id="iterative-habitual">Iterative and habitual aspect</dt>
+		<dd>
+			Aspectual readings denoting repeated, distributed, or customary action, conveyed through
+			verbal reduplication, the pluractional suffix <i lang="ain-Latn">-pa</i>, or auxiliary
+			constructions with <i lang="ain-Latn">kor an</i> / <i lang="ain-Latn">wa oka</i>. See
+			<Xr ch="verb-structure-and-plurality" /> and <Xr ch="tense-aspect-and-auxiliaries" />.
+		</dd>
+
+		<dt id="kamuy-yukar">Kamuy yukar (divine epic)</dt>
+		<dd>
+			Sung mythic narratives performed in the first-person voice of a deity (often an animal or
+			natural force), anchored by a recurring vocal refrain (<i lang="ain-Latn">sakehe</i>) and
+			typically narrated with first-person plural exclusive (<i lang="ain-Latn">ci=</i>,
+			<i lang="ain-Latn">=as</i>) or fourth-person affixes. See
+			<Xr ch="registers-oral-poetics-and-pragmatics" /> and <Xr ch="annotated-texts" />.
+		</dd>
+
 		<dt id="language-isolate">Language isolate</dt>
 		<dd>
 			A language with no demonstrably proven genetic relationship to any other known language
 			family. Hokkaido Ainu, together with Sakhalin and Kuril Ainu (forming the Ainuic family), is
 			classified as a language isolate in mainstream historical linguistics. See
 			<Xr ch="introduction-and-typological-profile" />.
+		</dd>
+
+		<dt id="lexical-causative">Lexical causative</dt>
+		<dd>
+			A non-productive or stem-specific transitive counterpart of an intransitive verb—formed with
+			older suffixes such as <i lang="ain-Latn">-ka</i>, <i lang="ain-Latn">-e</i>, or root-final
+			alternations—contrasting with the productive morphological causative
+			<i lang="ain-Latn">-re/-e/-te</i>. See <Xr ch="verb-structure-and-plurality" /> and
+			<Xr ch="valency-increasing-voice" />.
 		</dd>
 
 		<dt id="linked-transitive">Linked transitive</dt>
@@ -256,12 +501,36 @@
 			<Xr ch="valency-decreasing-voice" />.
 		</dd>
 
+		<dt id="mirativity">Mirativity</dt>
+		<dd>
+			The grammatical expression of sudden realization, surprise, or unprepared mind, attested in
+			evidential extensions (such as <i lang="ain-Latn">siri an</i>) and regional perfective forms
+			like Horobetsu <i lang="ain-Latn">awan</i>. See <Xr ch="tense-aspect-and-auxiliaries" /> and
+			<Xr ch="modality-and-evidentiality" />.
+		</dd>
+
 		<dt id="morphophonology">Morphophonology and sandhi</dt>
 		<dd>
 			Regular phonological alternations triggered at morpheme or word boundaries, including coda
 			<i lang="ain-Latn">/r/</i> assimilation before coronal stops and nasals, glide epenthesis in
 			vowel hiatus, and personal-affix junctural coalescence. See
 			<Xr ch="morphophonology-and-sandhi" />.
+		</dd>
+
+		<dt id="negative-polarity-item">Negative polarity item</dt>
+		<dd>
+			An indefinite expression formed from an interrogative pronoun plus additive
+			<i lang="ain-Latn">ka</i>—such as <i lang="ain-Latn">nen ka</i> ‘anyone / no one’ or
+			<i lang="ain-Latn">nep ka</i> ‘anything / nothing’—that yields negative indefinite readings
+			under clausal negation (<i lang="ain-Latn">somo</i>) or negative existentials
+			(<i lang="ain-Latn">isam</i>). See <Xr ch="negation-and-polarity" />.
+		</dd>
+
+		<dt id="nominal-predicate">Nominal predicate</dt>
+		<dd>
+			A non-verbal equational or classificational predicate headed by a noun phrase and linked to
+			its subject by the transitive-syntax copula <i lang="ain-Latn">ne</i>. See
+			<Xr ch="simple-clauses-copulas-and-existentials" />.
 		</dd>
 
 		<dt id="nominalization">Nominalization</dt>
@@ -281,12 +550,36 @@
 			<Xr ch="noun-incorporation-and-quasi-incorporation" />.
 		</dd>
 
+		<dt id="oblique-argument">Oblique argument</dt>
+		<dd>
+			A non-core participant marked by a postposition (such as <i lang="ain-Latn">ta</i>,
+			<i lang="ain-Latn">un</i>, <i lang="ain-Latn">wa</i>, <i lang="ain-Latn">ani</i>,
+			<i lang="ain-Latn">tura</i>) and ineligible for direct verbal person indexing unless promoted
+			by an applicative prefix. See <Xr ch="pronouns-demonstratives-numerals-and-postpositions" />
+			and <Xr ch="valency-increasing-voice" />.
+		</dd>
+
 		<dt id="parallelism">Parallelism</dt>
 		<dd>
 			The structured repetition of clauses, lexical couplets, and metrical lines characteristic of
 			Ainu oral literature (<i lang="ain-Latn">yukar</i>, <i lang="ain-Latn">kamuy yukar</i>,
 			<i lang="ain-Latn">uwepeker</i>) and formal oratory. See
 			<Xr ch="registers-oral-poetics-and-pragmatics" />.
+		</dd>
+
+		<dt id="perlative">Perlative</dt>
+		<dd>
+			The spatial path role (‘along, through, across an area’) marked by the postposition
+			<i lang="ain-Latn">peka</i> (and regional equivalents). See
+			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" />.
+		</dd>
+
+		<dt id="phasal-aspect">Phasal aspect</dt>
+		<dd>
+			Constructions encoding the inception, continuation, or completion of an event using auxiliary
+			or serial verbs such as <i lang="ain-Latn">oasi</i> ‘begin’, <i lang="ain-Latn">okere</i>
+			‘finish’, and <i lang="ain-Latn">wa isam</i> ‘completely, to the point of disappearance’. See
+			<Xr ch="tense-aspect-and-auxiliaries" />.
 		</dd>
 
 		<dt id="pitch-accent">Pitch accent</dt>
@@ -333,10 +626,28 @@
 			<Xr ch="pronouns-demonstratives-numerals-and-postpositions" />.
 		</dd>
 
+		<dt id="privative">Privative</dt>
+		<dd>
+			A lexical negative predicate (<i lang="ain-Latn">sak</i> ‘lack, be without’) expressing the
+			absence of a possessed entity or attribute, often contrasting with <i lang="ain-Latn">kor</i>
+			‘have’ and <i lang="ain-Latn">us</i> ‘be attached to’. See <Xr ch="negation-and-polarity" />
+			and <Xr ch="simple-clauses-copulas-and-existentials" />.
+		</dd>
+
+		<dt id="progressive-resultative">Progressive and resultative</dt>
+		<dd>
+			The core periphrastic aspectual opposition between ongoing dynamic activity marked by
+			<i lang="ain-Latn">kor an</i> (plural <i lang="ain-Latn">kor oka</i>) and an attained
+			resulting state marked by <i lang="ain-Latn">wa an</i> (plural <i lang="ain-Latn">wa oka</i>),
+			with northern/eastern dialects employing <i lang="ain-Latn">kan an</i> across part of this
+			domain. See <Xr ch="tense-aspect-and-auxiliaries" />.
+		</dd>
+
 		<dt id="prohibitive">Prohibitive</dt>
 		<dd>
 			A negative imperative construction forbidding an action, formed in Hokkaido Ainu with the
-			dedicated preverbal particle <i lang="ain-Latn">iteki</i> rather than the standard
+			dedicated preverbal particle <i lang="ain-Latn">iteki</i> (Shizunai
+			<i lang="ain-Latn">iteke</i>, Ishikari <i lang="ain-Latn">eciki</i>) rather than the standard
 			declarative negator <i lang="ain-Latn">somo</i>. See <Xr ch="negation-and-polarity" /> and
 			<Xr ch="sentence-types-questions-and-commands" />.
 		</dd>
@@ -362,6 +673,15 @@
 			reduced). See <Xr ch="noun-incorporation-and-quasi-incorporation" />.
 		</dd>
 
+		<dt id="quotative">Quotative</dt>
+		<dd>
+			A clause-final particle—principally <i lang="ain-Latn">sekor</i> (also
+			<i lang="ain-Latn">ari</i> in eastern/northern dialects)—marking direct or indirect speech,
+			thought, naming, and narrative-closing attributions. See
+			<Xr ch="clause-linkage-subordination-and-nominalization" /> and
+			<Xr ch="information-structure-and-discourse" />.
+		</dd>
+
 		<dt id="reciprocal">Reciprocal</dt>
 		<dd>
 			The valency-decreasing voice prefix <i lang="ain-Latn">u-</i>, indicating mutual action among
@@ -384,6 +704,15 @@
 			<Xr ch="valency-decreasing-voice" />.
 		</dd>
 
+		<dt id="register">Register (<i lang="ain-Latn">yayan itak</i> vs. <i lang="ain-Latn">atomte itak</i>)</dt>
+		<dd>
+			The stylistic and grammatical contrast between everyday colloquial speech
+			(<i lang="ain-Latn">yayan itak</i>) and elevated poetic or ceremonial language
+			(<i lang="ain-Latn">atomte itak</i>), affecting person-series selection, applicative density,
+			incorporation, and lexical choice. See <Xr ch="registers-oral-poetics-and-pragmatics" /> and
+			<Xr ch="annotated-texts" />.
+		</dd>
+
 		<dt id="relative-clause">Relative clause</dt>
 		<dd>
 			A prenominal modifying clause directly preceding its head noun without a relative pronoun or
@@ -392,13 +721,41 @@
 			<Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
+		<dt id="sakehe">Sakehe (refrain)</dt>
+		<dd>
+			The fixed, recurring melodic vocal refrain—often iconic of a deity’s cry or movement—that
+			frames lines of a <i lang="ain-Latn">kamuy yukar</i> (divine epic) and identifies the
+			narrating spirit. See <Xr ch="registers-oral-poetics-and-pragmatics" /> and
+			<Xr ch="annotated-texts" />.
+		</dd>
+
+		<dt id="sociative-causative">Sociative and indirect causative</dt>
+		<dd>
+			Causative readings—typically associated with the suffix <i lang="ain-Latn">-yar</i>—in which
+			the causer has an action performed through an intermediary, permits an action, or acts in
+			mediated involvement rather than direct physical manipulation. See
+			<Xr ch="valency-increasing-voice" />.
+		</dd>
+
+		<dt id="suppletion">Suppletion</dt>
+		<dd>
+			The use of etymologically unrelated roots to express grammatical contrasts within a single
+			paradigm, prominent in Hokkaido Ainu singular/plural verb pairs (<i lang="ain-Latn">an</i> /
+			<i lang="ain-Latn">oka</i> ‘exist’, <i lang="ain-Latn">ek</i> / <i lang="ain-Latn">arki</i>
+			‘come’, <i lang="ain-Latn">arpa</i> / <i lang="ain-Latn">paye</i> ‘go’,
+			<i lang="ain-Latn">rayke</i> / <i lang="ain-Latn">ronnu</i> ‘kill’) and lexical negatives
+			(<i lang="ain-Latn">easkay</i> / <i lang="ain-Latn">eaykap</i> ‘can / cannot’). See
+			<Xr ch="verb-structure-and-plurality" /> and <Xr ch="negation-and-polarity" />.
+		</dd>
+
 		<dt id="switch-reference">Switch-reference</dt>
 		<dd>
 			A clause-linking distinction indicating whether the subject of a dependent clause is the same
 			as or different from that of the following clause. In Hokkaido Ainu, conjunctive particles
 			such as <i lang="ain-Latn">wa</i> and <i lang="ain-Latn">hine</i> favour same-subject
-			continuity whereas <i lang="ain-Latn">akusu</i> frequently marks subject shift or narrative
-			transition, though the contrast is discourse-pragmatic rather than strictly syntactic. See
+			continuity whereas <i lang="ain-Latn">akusu</i> (and verse <i lang="ain-Latn">awa</i>)
+			frequently marks subject shift or narrative transition, though the contrast is
+			discourse-pragmatic rather than strictly syntactic. See
 			<Xr ch="clause-linkage-subordination-and-nominalization" />.
 		</dd>
 
@@ -420,12 +777,36 @@
 			>). See <Xr ch="information-structure-and-discourse" />.
 		</dd>
 
+		<dt id="topic-marker">Topic marker</dt>
+		<dd>
+			The post-nominal particle <i lang="ain-Latn">anak</i> / <i lang="ain-Latn">anakne</i>, which
+			sets off a thematic or contrastive topic at the left periphery of the clause without altering
+			grammatical relations. See <Xr ch="information-structure-and-discourse" />.
+		</dd>
+
+		<dt id="transitivity-pairs">Transitivity pairs</dt>
+		<dd>
+			Lexically paired intransitive and transitive verbs derived from a shared root via vocalic or
+			consonantal stem suffixes (e.g. <i lang="ain-Latn">-a/-e</i>, <i lang="ain-Latn">-i/-e</i>,
+			<i lang="ain-Latn">-ke/-ka</i>, <i lang="ain-Latn">-u/-e</i>), forming a core layer of Ainu
+			verbal derivation alongside productive voice affixes. See
+			<Xr ch="verb-structure-and-plurality" />.
+		</dd>
+
 		<dt id="transnumerality">Transnumerality</dt>
 		<dd>
 			The property of nouns being unspecified for singular versus plural number. A bare Hokkaido
 			Ainu noun denotes either one or multiple referents unless disambiguated by context, numerals,
 			verbal number, or the associative/group marker <i lang="ain-Latn">utar</i>. See
 			<Xr ch="nouns-and-the-noun-phrase" />.
+		</dd>
+
+		<dt id="uwepeker">Uwepeker (prose folktale)</dt>
+		<dd>
+			Traditional spoken prose narratives—encompassing human tales narrated in the fourth person
+			and comic trickster cycles (such as Pananpe and Penanpe) typically narrated in the third
+			person. See <Xr ch="registers-oral-poetics-and-pragmatics" /> and
+			<Xr ch="annotated-texts" />.
 		</dd>
 
 		<dt id="valency">Valency</dt>
@@ -441,6 +822,14 @@
 			(<i lang="ain-Latn">hotne</i>) and subtraction from the next multiple of twenty, combined
 			with human (<i lang="ain-Latn">-n/-iw</i>) and non-human (<i lang="ain-Latn">-p/-pe</i>)
 			classifier suffixes. See <Xr ch="pronouns-demonstratives-numerals-and-postpositions" />.
+		</dd>
+
+		<dt id="yukar">Yukar (heroic epic)</dt>
+		<dd>
+			Chanted heroic epics performed in rhythmic verse accompanied by hearth-rim percussion
+			(<i lang="ain-Latn">repni</i>), typically narrated in the first-person voice of a hero or
+			culture-hero deity using fourth-person affixes and dense poetic parallelism. See
+			<Xr ch="registers-oral-poetics-and-pragmatics" /> and <Xr ch="annotated-texts" />.
 		</dd>
 
 		<dt id="zero-anaphora">Zero anaphora</dt>
