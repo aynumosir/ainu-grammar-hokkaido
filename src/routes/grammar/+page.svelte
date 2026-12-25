@@ -56,8 +56,7 @@
 		</p>
 		<p>
 			Every numbered example is glossed morpheme by morpheme following the Leipzig Glossing Rules and
-			carries a citation of its source and a dialect tag. The chapters below are placeholders while
-			the grammar is being authored; the structure, numbering, and reference apparatus are in place.
+			carries a citation of its source and a dialect tag.
 		</p>
 	</section>
 

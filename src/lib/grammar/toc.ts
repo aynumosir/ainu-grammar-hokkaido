@@ -26,1007 +26,187 @@ export interface Part {
 
 export const parts: Part[] = [
 	{
-		title: "Part I — The Language and Its Setting",
+		title: "Part I — Introduction, Sources, and Conventions",
 		chapters: [
 			{
-				slug: "aims-scope-design-philosophy",
-				title: "Aims, Scope, and Design Philosophy of This Grammar",
-				summary: "The scope of the description, its dialect coverage, and how to read examples, citations, and evidence labels."
+				slug: "introduction-and-typological-profile",
+				title: "The Hokkaido Ainu Language: Setting, History, Classification, and Typological Profile",
+				summary: "Ethnonym, homeland, sociolinguistic status and revitalization, isolate classification and macro-comparison controversies, history of description, and typological overview."
 			},
 			{
-				slug: "typological-profile",
-				title: "A Typological Profile of Hokkaido Ainu",
-				summary: "Constituent order, person marking, possession, incorporation, and other principal structures of Hokkaido Ainu."
+				slug: "sources-dialects-and-corpora",
+				title: "Documentary Sources, Dialects, Oral Literature, and Corpus Methodology",
+				summary: "Reference grammars, dictionaries, early records, oral-literature genres and spoken corpora, Hokkaido dialect groupings, and corpus-evidence methodology."
 			},
 			{
-				slug: "ainu-people-homeland-history",
-				title: "The Ainu People, Their Homeland, and History",
-				summary: "The historical distribution of Ainu, the interpretation of its prehistory, and the social setting of the recorded language."
-			},
-			{
-				slug: "sociolinguistic-situation-revitalization",
-				title: "The Sociolinguistic Situation: Endangerment and Revitalization",
-				summary: "Language shift, community recording and teaching, institutional support, and the use of historical materials in revitalization."
-			},
-			{
-				slug: "genetic-position-macro-comparison",
-				title: "The Genetic Position of Ainu: Isolate Status and Macro-Comparison Controversies",
-				summary: "Ainu’s external classification, relationships among its varieties, and the evidence used in reconstruction and contact studies."
-			},
-			{
-				slug: "history-of-description-research",
-				title: "The History of Ainu Language Description and Previous Research",
-				summary: "Early records, Ainu writers, dialect descriptions, and the development of grammatical research and published corpora."
+				slug: "orthography-and-conventions",
+				title: "Writing Systems, Transcription, Glossing, and Analytical Conventions",
+				summary: "Latin phonemic transcription, katakana small-kana codas, historical orthographies, word division, Leipzig interlinear glossing, citations, and evidence grades."
 			}
 		]
 	},
 	{
-		title: "Part II — Sources, Conventions, Glossing, and Orthography",
+		title: "Part II — Phonology, Prosody, and Morphophonology",
 		chapters: [
 			{
-				slug: "written-sources-grammars-dictionaries",
-				title: "Written Sources: Grammars, Dictionaries, and the Philological Record",
-				summary: "The descriptive grammars, dictionaries, and early records used as evidence, with their dialect coverage and limitations."
+				slug: "segmental-phonology-and-phonotactics",
+				title: "Segmental Phonology, Syllable Structure, and Phonotactics",
+				summary: "Consonants, vowels, /s/ palatalization, /r/ and coda-r, laryngeals (/ʔ/, /h/), glides and hiatus, the (C)V(C) syllable template, coda constraints, and loanword adaptation."
 			},
 			{
-				slug: "oral-literature-and-spoken-corpora",
-				title: "The Oral-Literature Corpus and Spoken-Language Data",
-				summary: "Oral-literature editions and recordings, their speakers and genres, and the limits of the surviving documentary record."
+				slug: "prosody-and-pitch-accent",
+				title: "Pitch Accent, Word Prosody, and Utterance Intonation",
+				summary: "The pitch-accent placement rule, accented versus accentless dialects, prosodic unit and accent-versus-tone analyses, minimal pairs, compound/affixal accent, and intonation."
 			},
 			{
-				slug: "dialect-sample-and-corpus-method",
-				title: "The Dialect Sample and the Corpus-Quantification Method",
-				summary: "Dialect attribution, the scope of comparisons, and the sampling choices needed to interpret corpus evidence."
-			},
-			{
-				slug: "glossing-abbreviations-and-citation",
-				title: "Interlinear Glossing, Abbreviations, and Citation Conventions",
-				summary: "How to read interlinear examples, grammatical labels, dialect tags, citations, and evidence grades."
-			},
-			{
-				slug: "latin-phonemic-transcription",
-				title: "The Latin Phonemic Transcription",
-				summary: "Latin letter values, accent and boundary marks, and differences among phonemic transcriptions."
-			},
-			{
-				slug: "katakana-and-small-kana-codas",
-				title: "Katakana Orthography and the Extended Small-Kana Codas",
-				summary: "Katakana conventions for Ainu syllables, variation in final-consonant spelling, and the interpretation of older sources."
-			},
-			{
-				slug: "cyrillic-and-multiscript-rendering",
-				title: "Reading Ainu Across Writing Systems",
-				summary: "How source spellings, pronunciation, and grammatical analysis relate when reading Ainu in different writing systems."
-			},
-			{
-				slug: "historical-orthographies-and-the-batchelor-tradition",
-				title: "Historical Orthographies and the Batchelor Tradition",
-				summary: "Older Latin spelling conventions, the treatment of final r, and the interpretation of historical texts."
-			},
-			{
-				slug: "orthographic-standardization-and-word-division",
-				title: "Orthographic Standardization and the Word-Division Problem",
-				summary: "Variation in Ainu writing, person-marker notation, word division, and the relationship between spelling and analysis."
+				slug: "morphophonology-and-sandhi",
+				title: "Morphophonology, Sandhi, Stem Alternations, and Reduplication",
+				summary: "Coda-r and nasal assimilation, cluster simplification, glide epenthesis, citation versus combining stem shapes, personal-affix junctural sandhi, casual reduction, and reduplication."
 			}
 		]
 	},
 	{
-		title: "Part III — Segmental Phonetics, Phonology, and Phonotactics",
+		title: "Part III — Word Classes and the Nominal System",
 		chapters: [
 			{
-				slug: "consonant-inventory",
-				title: "The Consonant Inventory and Its Phonetic Realization",
-				summary: "The consonant inventory, its positional realizations, and differences among speakers and descriptive analyses."
+				slug: "word-classes-and-word-formation",
+				title: "Word Classes, Compounding, Derivation, and Lexical Categories",
+				summary: "The noun/verb bipartition and diagnostics, property verbs and the no-adjective thesis, nominal derivation (-po), noun-noun compounding, and lexical nominalizers (-p/-pe, -i/-hi, -kur)."
 			},
 			{
-				slug: "vowel-inventory",
-				title: "The Vowel Inventory and Vowel Realization",
-				summary: "The five vowels, phonetic duration and devoicing, with Sakhalin vowel length as a separate comparison."
+				slug: "nouns-and-the-noun-phrase",
+				title: "Nominal Subclasses, Formal Nouns, Number, and Noun Phrase Structure",
+				summary: "Common, proper, and bound nouns, the formal-noun set (ruwe, hawe, siri, humi, hi, pe, kur), transnumerality and -utar, and NP-internal constituent order and modification."
 			},
 			{
-				slug: "s-palatalization",
-				title: "/s/ and the s ~ š Palatalization Alternation",
-				summary: "Palatalization of /s/ in syllable onsets, codas, and connected speech, with the dialect limits of each description."
+				slug: "possession-and-affiliative-morphology",
+				title: "Possession, the Concept/Affiliative Opposition, and Possessive Constructions",
+				summary: "Alienable versus inalienable possession, concept versus affiliative stem forms (-V/-hV), possessive person marking, kor possessive constructions, and external possession."
 			},
 			{
-				slug: "rhotic-r",
-				title: "The Rhotic /r/ and Coda-r",
-				summary: "Realizations of /r/, the vowel-like release of final /r/, and grammatical evidence for distinguishing final /r/ from /rV/."
-			},
-			{
-				slug: "glottal-stop",
-				title: "Glottal Stops and the Distribution of /h/",
-				summary: "Glottal closure, competing phoneme and boundary analyses, and the distribution of /h/ in Hokkaido and Sakhalin."
-			},
-			{
-				slug: "syllable-template",
-				title: "Syllable Structure, Phonotactics, and Word-Edge Constraints",
-				summary: "Open and closed syllables, permitted codas, resyllabification, and restrictions within roots and across boundaries."
-			},
-			{
-				slug: "glides-w-y",
-				title: "Glides, Vowel Hiatus, and the Diphthong Question",
-				summary: "Final /y/ and /w/ as codas, diphthong terminology, and competing analyses of glides between vowels."
+				slug: "pronouns-demonstratives-numerals-and-postpositions",
+				title: "Pronouns, Demonstratives, Numerals, Quantifiers, and Postpositions",
+				summary: "Independent pronouns, demonstratives and spatial deixis, vigesimal numerals and classifiers, quantifiers, locative nouns, and case/adverbial postpositions."
 			}
 		]
 	},
 	{
-		title: "Part IV — Prosody and the Pitch-Accent System",
+		title: "Part IV — The Verb, Person Marking, and Valency",
 		chapters: [
 			{
-				slug: "pitch-accent-placement-rule",
-				title: "The Pitch-Accent Placement Rule and the Accented/Accentless Dialect Split",
-				summary: "Default accent placement, lexical exceptions, and the differences among Saru-type, Yakumo-type, and unaccented varieties."
+				slug: "verb-structure-and-plurality",
+				title: "The Verbal Template, Valence Classes, and Verbal Number",
+				summary: "The verb-word template, zero-valent, intransitive, transitive, and ditransitive subclasses, root-final transitivity pairs, and verbal plurality/pluractionality (-pa, suppletion, -hci)."
 			},
 			{
-				slug: "mora-syllable-accent-vs-tone-analysis",
-				title: "The Prosodic Unit and the Accent-versus-Tone Analysis",
-				summary: "Rising accent kernels, syllable weight, pitch contours, and the scope of phonological analyses across dialects."
+				slug: "person-marking-and-alignment",
+				title: "Person Marking, Fourth Person / Clusivity, and Alignment",
+				summary: "Subject and object personal affixes, prefix/suffix asymmetry, transitive indexing hierarchies, fourth-person functions (inclusive, indefinite, honorific, logophoric), and alignment."
 			},
 			{
-				slug: "lexical-contrastive-accent-minimal-pairs",
-				title: "Lexical/Contrastive Accent and Minimal Pairs",
-				summary: "Published accent-only minimal pairs, lexical exceptions to default placement, and the limits of functional-load claims."
+				slug: "valency-decreasing-voice",
+				title: "Valency-Decreasing Voice: Reflexive, Reciprocal, Antipassive, and Impersonal/Passive",
+				summary: "Reflexives (yay-, si-), reciprocal (u-), antipassive/detransitive (i-), middle (ci-), indefinite-agent/passive constructions (a=/an=), and voice-stacking constraints."
 			},
 			{
-				slug: "accent-in-compounds-and-affixation",
-				title: "Accent in Compounds and under Affixation and Cliticization",
-				summary: "Accent retention and reassignment in compounds, derivatives, and person-marked forms, with lexical exceptions and competing structural analyses."
+				slug: "valency-increasing-voice",
+				title: "Valency-Increasing Voice: Causatives and Applicatives",
+				summary: "Morphological causatives (-re/-e/-te, -ka, -yar), analytical causatives, the applicative prefixes (e-, ko-, o-) with corpus distributions, and valence-stacking rules."
 			},
 			{
-				slug: "phrasal-and-utterance-intonation",
-				title: "Phrasal and Utterance Intonation",
-				summary: "Saru, Shizunai, and Tokachi intonation descriptions, including rising and non-rising questions, exclamations, and phrase boundaries."
+				slug: "noun-incorporation-and-quasi-incorporation",
+				title: "Noun Incorporation, Possessor Stranding, and Quasi-Incorporation",
+				summary: "Object, subject, and adverbial incorporation, possessor stranding, Sato (2021) quasi-incorporation and Tamura's linked transitives, and typological/diachronic framing."
 			}
 		]
 	},
 	{
-		title: "Part V — Morphophonology and Sandhi",
+		title: "Part V — Predicate Semantics: TAM, Evidentiality, and Polarity",
 		chapters: [
 			{
-				slug: "coda-r-assimilation-sonorant-sandhi",
-				title: "Assimilation and Cluster Simplification: Coda /r/, Nasals, and Clusters",
-				summary: "Changes involving final /r/ and /n/, nasal place assimilation, particle-specific alternations, and the roles of pauses and sentence boundaries."
+				slug: "tense-aspect-and-auxiliaries",
+				title: "Tenselessness, Aspectual Auxiliaries, and Motion/Directional Constructions",
+				summary: "Tenselessness and temporal reference, progressive and resultative auxiliaries (kor an, wa an), phasal/iterative/habitual aspect, and directional/motion verbs."
 			},
 			{
-				slug: "glide-epenthesis-hiatus-resolution",
-				title: "Glide Epenthesis and Vowel-Hiatus Resolution",
-				summary: "Glide insertion, vowel weakening, glottal realization, and contraction, with their morphological conditions and dialect differences."
+				slug: "modality-and-evidentiality",
+				title: "Modality, Mood, and the Formal-Noun Evidential System",
+				summary: "Desiderative, epistemic, deontic, and dynamic modality (rusuy, kusu ne, nankor, kuni, easkay), formal-noun evidentials (ruwe, hawe, siri, humi), and genre patterning."
 			},
 			{
-				slug: "citation-vs-combining-stem-shapes",
-				title: "Citation Forms and Morphophonological Alternations",
-				summary: "Final-consonant pronunciation, prefix contraction, possessive morphology, and lexical history, with separate conditions for each pattern."
-			},
-			{
-				slug: "personal-affix-sandhi-connected-speech-reduction",
-				title: "Person Markers: Contraction, Accent, and Suffix Boundaries",
-				summary: "Dialect-specific person-prefix contraction, initial-vowel weakening, accent behavior, and pronunciation at person-suffix boundaries."
-			},
-			{
-				slug: "reduplication-phonology-rule-interaction",
-				title: "Reduplication and Phonological Alternations",
-				summary: "Root, partial, and whole-stem reduplication, their lexical restrictions, and documented consonant and boundary effects."
+				slug: "negation-and-polarity",
+				title: "Clausal, Constituent, Lexical, and Prohibitive Negation",
+				summary: "Standard negation (somo), lexical and suppletive negatives (isam, sak, eramiskari, eaykap), negative polarity and concord, constituent negation, and prohibitives (iteki)."
 			}
 		]
 	},
 	{
-		title: "Part VI — Word Classes and Nominal Morphology",
+		title: "Part VI — Clause Structure, Complex Sentences, and Information Structure",
 		chapters: [
 			{
-				slug: "word-class-inventory-and-diagnostics",
-				title: "Word Classes and Their Diagnostics",
-				summary: "The major classification schemes and their grammatical diagnostics, including person marking, dependence, modification, and disputed category boundaries."
+				slug: "simple-clauses-copulas-and-existentials",
+				title: "Simple Clauses, Copulas, Existentials, and Non-Verbal Predication",
+				summary: "Head-final SOV constituent order, grammatical relations, copular predication (ne), existential/locative/possessive predicates (an/oka, kor), and comparatives."
 			},
 			{
-				slug: "nominal-subclasses-and-bound-nouns",
-				title: "Nominal Subclasses and Dependence",
-				summary: "Common nouns, locative nouns, pronouns, and formal nouns, compared through possession, independence, modification, and grammatical location."
+				slug: "sentence-types-questions-and-commands",
+				title: "Sentence Types: Questions, Commands, Wishes, and Exclamations",
+				summary: "Polar and content interrogatives, sentence-final particles (ya, he), imperatives, prohibitives, hortatives and optatives (ro, yan), and exclamatives."
 			},
 			{
-				slug: "formal-defective-nouns",
-				title: "Formal Nouns and Nominalizing Constructions",
-				summary: "Dependent nominal heads, their modifiers, and the competing analyses of relative, complement, and evidential uses."
+				slug: "clause-linkage-subordination-and-nominalization",
+				title: "Clause Linkage, Subordination, Complementation, and Relativization",
+				summary: "Clause chaining (wa, hine, akusu) and switch-reference, coordination, adverbial clauses (yakne, yakka, kusu), complementation (sekor, formal nouns), and relative clauses."
 			},
 			{
-				slug: "verbal-subclasses-taxonomy",
-				title: "Verb Classes, Arguments, and Person Marking",
-				summary: "Verb subclasses defined through person marking and argument structure, including zero-argument predicates, locative objects, copular complements, and derived higher-valency forms."
-			},
-			{
-				slug: "no-adjective-class-property-verbs",
-				title: "Property Predicates and the Adjective Analysis",
-				summary: "The verbal morphology and syntax of property predicates, their state and change readings, and the modern and historical classification debates."
-			},
-			{
-				slug: "nominal-derivation-diminutive-augmentative",
-				title: "Diminutive and Affective Noun Formation",
-				summary: "The suffix -po, lexicalized formations, regional okkaypo meanings, and historical Horobetsu kinship uses."
-			},
-			{
-				slug: "noun-noun-compounding",
-				title: "Nominal Compounds and Their Structure",
-				summary: "Compound diagnostics, six documented formation patterns, nominal conversion, and lexicalization at the phrase boundary."
-			},
-			{
-				slug: "deverbal-denominal-noun-derivation",
-				title: "Noun Formation from Verbs and Nouns",
-				summary: "Nominalizing forms, lexical person-shaped prefixes, conversion, and the relationship between lexical nouns and clause-level constructions."
-			},
-			{
-				slug: "nominal-number-utar-transnumerality",
-				title: "Nominal Number and Utar",
-				summary: "Number-neutral nouns, plural and associative utar, lexical plurals, and source differences over animacy and possession."
-			},
-			{
-				slug: "noun-phrase-structure",
-				title: "Noun-Phrase Structure",
-				summary: "Modifiers, demonstratives, numerals, locative expressions, possession, and coordination, with attributed differences in analysis."
+				slug: "information-structure-and-discourse",
+				title: "Information Structure, Reference Tracking, and Discourse Particles",
+				summary: "Topic marking (anakne), focus and clefting, word-order variation, zero anaphora and participant tracking, quotation/reported speech, and discourse particles."
 			}
 		]
 	},
 	{
-		title: "Part VII — Possession and the Affiliative System",
+		title: "Part VII — Variation, Registers, History, and Connected Texts",
 		chapters: [
 			{
-				slug: "alienable-inalienable-split",
-				title: "Possessive Constructions and Alienability",
-				summary: "Possession with kor and affiliative nouns, lexical and dialect variation, and the limits of semantic classifications."
+				slug: "registers-oral-poetics-and-pragmatics",
+				title: "Registers, Oral Poetics, Parallelism, and Pragmatic Formulae",
+				summary: "Prose versus verse (yukar, kamuy yukar, uwepeker), poetic parallelism and couplets, archaic/elevated forms, gendered and honorific/taboo registers, and ritual formulae."
 			},
 			{
-				slug: "concept-form-affiliative-form",
-				title: "Concept, Affiliative, and Personal Forms",
-				summary: "Possessive noun forms, short and long variants, person marking, and the interpretation of expressed and unspecified possessors."
+				slug: "dialect-variation-and-comparative-ainu",
+				title: "Hokkaido Dialect Geography and Sakhalin/Kuril Structural Contrast",
+				summary: "Southwest versus Northeast/Central Hokkaido isoglosses, Sakhalin and Kuril structural contrasts, and contact/diachronic overview."
 			},
 			{
-				slug: "affiliative-suffix-morphophonology",
-				title: "Affiliative Suffix Patterns",
-				summary: "Phonological conditions, lexical suffix classes, exceptional forms, and attributed historical analyses of possessive morphology."
-			},
-			{
-				slug: "adnominal-possession-double-marking",
-				title: "Adnominal Possession and Double Marking",
-				summary: "Possessor phrases, head marking, kor with affiliative nouns, classifier verbs, and nested possessive relations."
-			},
-			{
-				slug: "external-possession-possessor-raising",
-				title: "Possessors in Noun Incorporation",
-				summary: "Possessor-to-subject incorporation, its person marking, and the different restrictions on object incorporation."
-			},
-			{
-				slug: "kinship-honorific-possession",
-				title: "Kinship, Address, and Possession",
-				summary: "Lexical and dialect differences in kinship possession, reference and address, honorific fourth person, and narrative possession."
+				slug: "annotated-texts",
+				title: "Annotated Texts Across Hokkaido Genres and Dialects",
+				summary: "Curated, source-attributed, interlinearly glossed Hokkaido Ainu texts and excerpts across genres and dialects, respecting source provenance and rights."
 			}
 		]
 	},
 	{
-		title: "Part VIII — Pronouns, Demonstratives, Postpositions, and Numerals",
+		title: "Part VIII — Reference Apparatus",
 		chapters: [
 			{
-				slug: "independent-personal-pronouns",
-				title: "Independent Personal Pronouns",
-				summary: "Dialect-specific pronoun paradigms, emphasis and contrast, third-person expressions, and the boundary between pronouns and possessed group nouns."
-			},
-			{
-				slug: "demonstratives-anaphora-definiteness",
-				title: "Demonstratives and Reference",
-				summary: "Saru demonstrative modifiers, spatial and discourse reference, formal-noun combinations, and regional differences."
-			},
-			{
-				slug: "interrogative-pro-forms",
-				title: "Interrogative and Indefinite Expressions",
-				summary: "Question-word classes, their dialect forms and sentence patterns, and their relationship to indefinite expressions."
-			},
-			{
-				slug: "relational-and-spatial-nouns",
-				title: "Relational Nouns, Spatial Forms, and Quasi-Incorporation",
-				summary: "Locative noun classes, person marking, basic and long forms, spatial meanings, and Satō’s quasi-incorporation analysis of or."
-			},
-			{
-				slug: "postpositions-local-case-and-motion-events",
-				title: "Place Particles and Motion Expressions",
-				summary: "Location, direction, origin, area, and route constructions, their dialect differences, and their relationship to postposed adverbs and translative ne."
-			},
-			{
-				slug: "vigesimal-numeral-system",
-				title: "Numeral Forms and Counting Systems",
-				summary: "Adnominal, nominal, and enumeration forms, vigesimal composition, overcounting, and regional decimal systems."
-			},
-			{
-				slug: "numeral-classifiers-ordinals-and-quantifier-syntax",
-				title: "Numeral Syntax, Ordinals, and Quantity",
-				summary: "Numeral position and independent use, compound counts, classifier analyses, ordinal expressions, and the interaction of quantity with number."
-			}
-		]
-	},
-	{
-		title: "Part IX — The Verb: Structure, Transitivity, and Verbal Number",
-		chapters: [
-			{
-				slug: "verb-word-template",
-				title: "The Verb Word and Its Boundaries",
-				summary: "Source-specific derivational templates, argument structure, number morphology, person zones, and the distinction between a verb word and quasi-incorporation."
-			},
-			{
-				slug: "transitivity-and-valence-classes",
-				title: "Transitivity and Valency Classes",
-				summary: "Argument frames, ambient and experienced states, locative objects, copular person marking, higher valency, and competing analyses of arity."
-			},
-			{
-				slug: "suppletive-verbal-number",
-				title: "Verbal Number and Stem Alternation",
-				summary: "Lexical number pairs, participant and event number, dialect forms, additional pa and ci, and the effects of respect and narrative person."
-			},
-			{
-				slug: "light-and-pro-verbs",
-				title: "Ki, Support Constructions, and Pro-Verbs",
-				summary: "Lexical, formal, assertive, poetic, and referential uses of ki, with their person-marking patterns and dialect differences."
-			},
-			{
-				slug: "denominal-deverbal-verb-derivation",
-				title: "Verb Formation from Nouns and Verbal Roots",
-				summary: "Lexicalized nominal formations, bound roots, transitivity pairs, different uses of kar, and intensive no."
-			},
-			{
-				slug: "adverbializer-no",
-				title: "Adverbial and Intensive No",
-				summary: "Manner formation, lexical restrictions, unsuffixed adverbs, clause-linking no, and distinct intensive verbal forms."
-			}
-		]
-	},
-	{
-		title: "Part X — The Personal-Affix System and Alignment",
-		chapters: [
-			{
-				slug: "person-marking-architecture",
-				title: "Person Marking and Argument Roles",
-				summary: "Basic S, A, and O paradigms, person-conditioned alignment, interaction forms, zero third person, and the morphological status of person markers."
-			},
-			{
-				slug: "first-second-person-singular-affixes",
-				title: "First- and Second-Person Singular",
-				summary: "Subject and object forms, regional contraction, neutral second-person alignment, and the interaction paradigm."
-			},
-			{
-				slug: "first-person-plural-and-clusivity",
-				title: "First-Person Plural and Clusivity",
-				summary: "Exclusive and inclusive reference, subject and object forms, narrative uses, and dialect-specific analyses of group reference."
-			},
-			{
-				slug: "eci-portmanteau-and-second-plural",
-				title: "Eci and Person Interactions",
-				summary: "Second-plural marking, the Saru/Chitose first-to-second portmanteau, reverse interactions, and regional and literary alternatives."
-			},
-			{
-				slug: "object-indexing-monotransitive",
-				title: "Object Indexing and Three-Place Verbs",
-				summary: "The object series, recipient and theme indexing, third-person zero, and the distinction between person indexes and semantic arguments."
-			},
-			{
-				slug: "indefinite-fourth-person-paradigm",
-				title: "Fourth-Person Forms and Their Uses",
-				summary: "Inclusive, indefinite, honorific, narrative, and quoted-speaker reference, with dialect differences in form and number and competing semantic analyses."
-			},
-			{
-				slug: "fourth-person-honorific",
-				title: "Fourth Person in Respectful Address",
-				summary: "Honorific person forms, verbal number, speaker and family differences, regional alternatives, and the distinction from narrative and quoted-speaker uses."
-			},
-			{
-				slug: "personal-affix-template-and-ordering",
-				title: "Person-Marker Order and Stem Boundaries",
-				summary: "Prefix sequences, portmanteaux, prefix–suffix combinations, additional number marking, and evidence for separable person forms."
-			},
-			{
-				slug: "person-number-interactions",
-				title: "Person and Verbal Number",
-				summary: "Participant number, comitative grouping, numeral constructions, fourth-person mismatches, and additional plural morphology."
-			},
-			{
-				slug: "alignment-split-intransitive",
-				title: "Intransitive Subjects and Semantic Roles",
-				summary: "Subject marking of agents, patients, and experiencers, lexical classes in incorporation, and the difference between valency and person-conditioned alignment."
-			},
-			{
-				slug: "alignment-hierarchical-and-the-debate",
-				title: "Mixed Alignment and Hierarchical Analyses",
-				summary: "The Hokkaido person-conditioned patterns, interaction forms, the Sakhalin inverse proposal, and the separate questions raised by lexical classes and voice."
-			}
-		]
-	},
-	{
-		title: "Part XI — Valency, Voice, and Noun Incorporation",
-		chapters: [
-			{
-				slug: "valency-voice-overview",
-				title: "Valency and Voice Constructions",
-				summary: "Argument structure, person-index diagnostics, principal derivational effects, lexical formation, and competing voice analyses."
-			},
-			{
-				slug: "causative-morphological-re-e-te",
-				title: "The Productive Causative -re, -te, and -e",
-				summary: "Suffix forms, causee marking, direct and indirect causation, permissive and coercive readings, lexical restrictions, and a Horobetsu clause-linkage proposal."
-			},
-			{
-				slug: "transitivizer-ka-valency-pairs",
-				title: "Lexical Verb Pairs and Causative -ka",
-				summary: "Root-based forming suffixes, motion causatives, regional -ka variation, derived bases, and competing classifications of causative morphology."
-			},
-			{
-				slug: "causee-marking-ditransitive-double-causative",
-				title: "Causees and Multiple Causative Layers",
-				summary: "Causee objects, retained themes, different analyses of double causation, four-participant textual evidence, and restrictions on causee backgrounding."
-			},
-			{
-				slug: "permissive-sociative-causative-yar",
-				title: "Indefinite Causative -yar and -ar",
-				summary: "Valency-retaining causation, retained objects, oblique causees, conflicting suffix distributions, and older plural and Ishikari analyses."
-			},
-			{
-				slug: "applicative-system-overview",
-				title: "Applicative Constructions and Their Arguments",
-				summary: "The three applicative prefixes, changes in argument structure and person marking, overlapping semantic roles, and source-specific classifications."
-			},
-			{
-				slug: "applicative-e",
-				title: "The e- Applicative",
-				summary: "Instrument, purpose, content, and place relations, with Nakagawa’s four constructional subtypes and Bugaeva’s lexical classification."
-			},
-			{
-				slug: "applicative-ko",
-				title: "The ko- Applicative",
-				summary: "Directed and comitative relations, spatial and personal goals, source objects, instrumental uses, and incorporation."
-			},
-			{
-				slug: "applicative-o",
-				title: "The o- Applicative",
-				summary: "Applied places, motion goals, contrasts with ko-, and differing source descriptions of source and instrumental meanings."
-			},
-			{
-				slug: "applicative-stacking-relativization-feeding",
-				title: "Multiple Applicatives, Incorporation, and Relative Clauses",
-				summary: "Documented applicative combinations, noun incorporation and prefix order, and relative clauses with applied objects or retained role markers."
-			},
-			{
-				slug: "antipassive-detransitive-i",
-				title: "Antipassive and Unspecified-Object i-",
-				summary: "Object backgrounding, person marking, conventional activities, interaction with applicatives, lexical exceptions, and competing historical accounts."
-			},
-			{
-				slug: "reflexive-yay",
-				title: "Reflexive yay- and Its Extensions",
-				summary: "Participant identity, intentionality and direct-reflexive analyses, reflexive possession, lexical extensions, and combinations with si-."
-			},
-			{
-				slug: "reflexive-possessive-si",
-				title: "Reflexive si- in Verbal and Spatial Constructions",
-				summary: "Bodily motion and change, indirect reflexivity, causatives and pretending, locative coreference, and proposed historical developments."
-			},
-			{
-				slug: "reciprocal-u",
-				title: "Reciprocal u- and Joint Participation",
-				summary: "Canonical and indirect reciprocals, object-oriented constructions, incorporated possessors, and the distinction between reciprocal and sociative forms."
-			},
-			{
-				slug: "middle-anticausative-passive",
-				title: "Middle ci- and the Passive Analysis",
-				summary: "Middle and resultative descriptions, person restrictions, agent phrases, competing analyses of passive patients, and anticausative meanings."
-			},
-			{
-				slug: "noun-incorporation-object",
-				title: "Object Noun Incorporation",
-				summary: "Wordhood and person diagnostics, remaining objects, generic reference, incorporated compound nouns, two-object formations, and possession restrictions."
-			},
-			{
-				slug: "noun-incorporation-subject-possessor-stranding",
-				title: "Subject Incorporation and External Possessors",
-				summary: "Natural-phenomenon predicates, possessed stems with external subjects, natural-force actors, changes in grammatical relation, and competing restrictions."
-			},
-			{
-				slug: "noun-incorporation-oblique-polysynthesis-debate",
-				title: "Incorporation, Quasi-Incorporation, and Word Structure",
-				summary: "Applicative-related incorporation, affix order, Tamura’s 連他動詞, Satō’s lexical quasi-incorporation, Nakagawa’s one-word and two-word forms, and the theoretical debates."
-			},
-			{
-				slug: "adverbial-incorporation",
-				title: "Manner Compounds and Adverbial Incorporation",
-				summary: "Property-verb components, derived adverbs, lexicalized mono, temporal nouns, and source disagreements over productivity."
-			}
-		]
-	},
-	{
-		title: "Part XII — The Simple Clause and Nonverbal Predication",
-		chapters: [
-			{
-				slug: "constituent-order-head-final",
-				title: "Constituent Order and the Verb-Final Clause",
-				summary: "Preverbal noun phrases and adverbials, differing accounts of participant order, head-final phrases, clause endings, and later specifications with ki."
-			},
-			{
-				slug: "argument-realization-indexing",
-				title: "Argument Realization and Person Indexing",
-				summary: "Argument count, person forms, omitted noun phrases, unindexed themes, incorporation, and locative role information."
-			},
-			{
-				slug: "nonconfigurationality-pronominal-argument",
-				title: "Noun Phrases and Pronominal-Argument Analyses",
-				summary: "Head marking, Satō’s layered clause analysis, unindexed core arguments, shared argumenthood, and the limits of word-order and quantifier evidence."
-			},
-			{
-				slug: "oblique-adjunct-verbless-clauses",
-				title: "Oblique Expressions and Verbless Utterances",
-				summary: "Locative objects and adjuncts, complete noun-phrase utterances, echo questions, formal-noun endings, and ambient predicate boundaries."
-			},
-			{
-				slug: "copula-ne-predicate-nominals",
-				title: "Copular ne and Nominal Predication",
-				summary: "Identity and classification, subject marking without object indexes, syntactic and semantic valency, state and change readings, negation, and attributive ne."
-			},
-			{
-				slug: "existential-locational-an-oka",
-				title: "Existential and Locational Predicates",
-				summary: "Existence, personal location, regional plural forms, narrative number, seasonal change, continuation, and lexical absence."
-			},
-			{
-				slug: "predicative-possession-clauses",
-				title: "Predicative Possession",
-				summary: "Possessor and possessee subjects, kor and existential constructions, kinship and affiliation, source-specific corpus findings, incorporation, and lack."
-			},
-			{
-				slug: "property-concept-predication",
-				title: "Property Predicates",
-				summary: "Direct predication and person marking, state and change readings, manner and auxiliary uses, ambient conditions, and the adjective debate."
-			},
-			{
-				slug: "nonverbal-predicate-tam-negation",
-				title: "Copular Negation and Clause Endings",
-				summary: "Negative nominal predicates, evidential endings, polar and content questions, scope, ordering restrictions, and competing structural analyses."
-			}
-		]
-	},
-	{
-		title: "Part XIII — Nominalization, Relativization, and Complementation",
-		chapters: [
-			{
-				slug: "nominalization-p-pe",
-				title: "P and Pe: Participants, Content, and Clause Endings",
-				summary: "Sound-conditioned forms, phrase scope, relative participants, instrumental heads, content nominalization, human reference, and normative and linking uses."
-			},
-			{
-				slug: "lexical-head-formal-noun-nominalization",
-				title: "Lexical Heads and Formal-Noun Nominalization",
-				summary: "Hi and place/time relations, sensory complements, conventional words and relative phrases, Tokachi independent endings, and Horobetsu adverbial clauses."
-			},
-			{
-				slug: "prenominal-gap-relative-clauses",
-				title: "Relative Clauses and Accessible Relations",
-				summary: "Prenominal heads, argument roles, retained oblique relations, locative and possessive morphology, source qualifications, and comparison equivalents."
-			},
-			{
-				slug: "headless-internally-headed-noun-modifying-clauses",
-				title: "General Heads, Gapless Clauses, and Internal-Head Analyses",
-				summary: "Overt light heads, complement relations, and Dal Corso’s source-limited incorporation and internally headed relative proposals."
-			},
-			{
-				slug: "quotative-complementation-sekor",
-				title: "Quotation, Logophoric Speech, and Indirect Reports",
-				summary: "Quoted person reference, the syntactic reassessment of logophoric speech, indirect content, ordering flexibility, and regional predicate selection."
-			},
-			{
-				slug: "nominalized-complements-control-raising",
-				title: "Nominalized Complements and Complex Predicates",
-				summary: "Complement functions, sensory content, overt and zero nominalization, bare verb and auxiliary constructions, and participant reference."
-			},
-			{
-				slug: "kuni-complementizer-purpose-complements",
-				title: "Kuni, Indirect Complements, and Purpose Clauses",
-				summary: "Prospective and inferential content, kunak and yak, reported instructions with causatives, kunine purpose linkage, and nominal expressions."
-			}
-		]
-	},
-	{
-		title: "Part XIV — Tense, Aspect, Mood, and Modality",
-		chapters: [
-			{
-				slug: "tam-overview",
-				title: "Time, Aspect, Modality, and Evidentiality",
-				summary: "Contextual time reference, construction types, competing a and aan analyses, existential combinations, participant identity, and dialect restrictions."
-			},
-			{
-				slug: "tenselessness-and-time-reference",
-				title: "Time Reference Without Obligatory Tense",
-				summary: "Contextual event time, speech-time and narrative reference points, prospective expressions, and the interpretation of unmarked predicates."
-			},
-			{
-				slug: "existential-aspect-an-oka",
-				title: "Existential Aspect: Kor An and Wa An",
-				summary: "Activities, habits, resulting states, person and number controllers, lexical interpretation, negative constructions, and regional limits."
-			},
-			{
-				slug: "perfective-anterior-a",
-				title: "A, Rok, and Aan: Earlier Situations and Discovery",
-				summary: "Contextual contrasts, participant number, sustained and repeated events, retrospective discovery, regional forms, and competing aspectual analyses."
-			},
-			{
-				slug: "continuative-siri-siran-kane-an",
-				title: "Kane An, Regional Continuatives, and Appearance",
-				summary: "Ongoing and resulting states, degree and emphasis, Shizunai and Samani patterns, Tokachi and Ishikari forms, and distinct evidential constructions."
-			},
-			{
-				slug: "phasal-iterative-habitual-aspect",
-				title: "Completion, Repetition, and Event Phases",
-				summary: "Finishing and disappearance, person marking on supplementary verbs, nisa, brief actions, ranke, contextual beginnings, and persistent results."
-			},
-			{
-				slug: "imperative-and-prohibitive",
-				title: "Commands, Requests, and Prohibitions",
-				summary: "Direct imperative morphology, plural and polite forms, requests and final particles, indirect directives, and regional prohibitive expressions."
-			},
-			{
-				slug: "hortative-and-optative",
-				title: "Invitations, Deliberation, and Wishes",
-				summary: "Inclusive and other-person ro constructions, regional endings, Shizunai na, self-directed so, and wishes with ta and oka."
-			},
-			{
-				slug: "desiderative-rusuy",
-				title: "Desire, Rusuy, and Compound Predicates",
-				summary: "Separate auxiliaries and lexical compounds, person placement, the desirer and action participant, impending feelings, and competing incorporation analyses."
-			},
-			{
-				slug: "abilitative-easkay-eaykap",
-				title: "Ability and Inability",
-				summary: "Easkay and eaykap, person-marked lexical uses, compounds, ka, dialect and register limits, and more specific obstacles to action."
-			},
-			{
-				slug: "deontic-necessity",
-				title: "Necessity, Advice, and Permission",
-				summary: "Easirki, obligation and expectation with kuni, conditional advice and permission, and ordinary person marking in indirect directives."
-			},
-			{
-				slug: "epistemic-irrealis-modality",
-				title: "Conjecture, Intention, and Prospective Events",
-				summary: "Contextual nankor, kusu ne and regional kusu ki, impending events, competing oasi analyses, seeming, circumlocution, and conditional context."
-			}
-		]
-	},
-	{
-		title: "Part XV — Evidentiality and Mirativity",
-		chapters: [
-			{
-				slug: "evidential-schema-overview",
-				title: "Formal Nouns and Evidential Constructions",
-				summary: "The four noun families, internal complements and clause endings, regional frames, competing semantic accounts, negation, and construction-specific ordering."
-			},
-			{
-				slug: "ruwe-ne-inferential",
-				title: "Ruwe: Fact, Knowledge, and Clause Endings",
-				summary: "Personal circumstances and explanations, nominal morphology, questions and replies, knowledge-based analyses, negation, and lexical ruwe an."
-			},
-			{
-				slug: "siri-ne-situational",
-				title: "Siri: Visible Appearance and Ongoing Situations",
-				summary: "Appearance and identity, descriptions of the speaker’s conduct, visual inference, aspectual and lexical uses, and Tokachi predication restrictions."
-			},
-			{
-				slug: "hawe-ne-reportative",
-				title: "Hawe: Voice, Wording, and Reports",
-				summary: "The speaker’s own wording, immediate reports, questions about meaningful cries, nominal morphology, and hawe as in inference and reported discourse."
-			},
-			{
-				slug: "humi-ne-sensory",
-				title: "Humi: Sensation and Internal Experience",
-				summary: "Bodily and emotional experience, humi ne continuations, sound-based questions, Tokachi and Shizunai evidence, and the absence of a sensation."
-			},
-			{
-				slug: "mirativity-scope-grammaticalization",
-				title: "Evidential Combinations, Discovery, and Structural Change",
-				summary: "Exclamation and aan, double evidentials, construction-specific ordering, competing constituency analyses, grammaticalization proposals, and regional endings."
-			}
-		]
-	},
-	{
-		title: "Part XVI — Negation",
-		chapters: [
-			{
-				slug: "negation-somo-standard-clausal",
-				title: "Clausal Negation with Somo",
-				summary: "Preverbal and postverbal negatives, ka and the somo ki analysis, nominal predicates, evidential scope, regional forms, and construction-specific limits."
-			},
-			{
-				slug: "negation-existential-possessive-isam",
-				title: "Absence and Lack: Isam and Sak",
-				summary: "Negative existential and possessive predicates, subject and object contrasts, lexical alternatives, figurative completion, and an attributed historical proposal."
-			},
-			{
-				slug: "negation-ability-cognition-predicates",
-				title: "Inability, Inexperience, and Lack of Knowledge",
-				summary: "Lexical contrasts, independent and auxiliary uses, capacity and circumstances, and dialect and register restrictions."
-			},
-			{
-				slug: "negation-polarity-items-scope",
-				title: "Indefinite Expressions and Negation",
-				summary: "Affirmative and negative readings, interrogative and indefinite bases, variable ka meanings, free choice, and the placement of negation."
-			},
-			{
-				slug: "negation-prohibitive-iteki",
-				title: "Prohibitions with Iteki and Related Forms",
-				summary: "Bare imperative and person-marked directives, regional prohibitives, placement, plural and polite address, and advisory expressions."
-			}
-		]
-	},
-	{
-		title: "Part XVII — Clause Linkage and Adverbial Subordination",
-		chapters: [
-			{
-				slug: "clause-linkage-overview",
-				title: "Clause Linkage and Its Analyses",
-				summary: "Unchanged verb forms, connective categories, competing structural accounts, participant reference, and the principal linking relations."
-			},
-			{
-				slug: "sequential-wa-and-clause-chaining",
-				title: "Wa, Connected Events, and Ayne",
-				summary: "Sequence, causation, manner and result states, shared and different subjects, duration with ayne, and source-specific negative and phonological patterns."
-			},
-			{
-				slug: "hine-akusu-switch-reference",
-				title: "Hine, Akusu, and Narrative Progression",
-				summary: "Successive information, related developments, regional and genre preferences, participant changes, and attributed narrative-boundary analyses."
-			},
-			{
-				slug: "simultaneous-kor-clauses",
-				title: "Kor: Simultaneity, Habits, and Conditions",
-				summary: "Overlapping situations with shared or different subjects, continuative constructions, habitual and factual uses, regional forms, and historical proposals."
-			},
-			{
-				slug: "conditional-temporal-concessive-clauses",
-				title: "Conditional, Temporal, and Concessive Constructions",
-				summary: "Premises with yakun, evaluation with yak, regional ciki and cik uses, factual sequences, wishes, and hypothetical or realized concessions."
-			},
-			{
-				slug: "causal-and-purpose-clauses",
-				title: "Reasons, Purposes, and Desired Outcomes",
-				summary: "Kusu, wa kusu, hi kusu, kunine, participant relations, independent connective uses, and regional functions."
-			},
-			{
-				slug: "manner-and-degree-adverbial-clauses",
-				title: "Manner, Appearance, Degree, and Comparison",
-				summary: "No and its word-class boundary, koraci, source-specific appearance analyses, extent clauses, and degree-adjunct relativization."
-			},
-			{
-				slug: "tail-head-linkage-and-narrative-cohesion",
-				title: "Narrative Continuation and Repetition",
-				summary: "Connective formal nouns, orowa expressions, recapitulation and reference, and attributed analyses of narrative boundaries."
-			}
-		]
-	},
-	{
-		title: "Part XVIII — Information Structure, Sentence-Final Particles, and Minor Classes",
-		chapters: [
-			{
-				slug: "reference-tracking",
-				title: "Reference Tracking and Omitted Expressions",
-				summary: "Contextual recovery, third-person ambiguity, fourth-person reference, and continuity across linked clauses."
-			},
-			{
-				slug: "topic-marking-anakne",
-				title: "Topics and Anakne",
-				summary: "Topic phrases and grammatical roles, repeated topics, contrasts, and the source-specific effects of related particles."
-			},
-			{
-				slug: "cleft-nominalization-focus",
-				title: "Nominalization and Focus",
-				summary: "Relative heads, content nominalization, copular identification, naming, and the limits of an exhaustive cleft analysis."
-			},
-			{
-				slug: "pragmatic-word-order-dislocation",
-				title: "Word Order in Context",
-				summary: "Published participant orders, topic placement, role interpretation, fronted adjuncts, and construction-specific ordering limits."
-			},
-			{
-				slug: "sentence-final-particles-illocutionary-force",
-				title: "Sentence-Final Particles and Interaction",
-				summary: "Requests, suggestions, response-seeking endings, emphatic combinations, recollection, and source-specific inventories."
-			},
-			{
-				slug: "interrogative-strategies-question-particles",
-				title: "Questions and Interrogative Particles",
-				summary: "Polar and content questions, intonation, nominal endings, ya and he, embedded questions, replies, and dialect differences."
-			},
-			{
-				slug: "gendered-register-speech",
-				title: "Gender, Address, and Speech Conventions",
-				summary: "Honorific address, interjections, changing greeting conventions, regional performance roles, and limits of the conversational record."
-			},
-			{
-				slug: "adverbs-degree-comparison",
-				title: "Adverbs, Degree, and Comparison",
-				summary: "Basic, derived, and converted adverbs, antecedents of postpositional forms, directional constructions, degree comparison, and iyotta."
-			},
-			{
-				slug: "conjunctions-discourse-connectives",
-				title: "Connective Expressions in Discourse",
-				summary: "The orowa family, connective placement and pauses, rapok constructions, and the distinction from nominal coordination."
-			},
-			{
-				slug: "interjections-ideophones-sound-symbolism",
-				title: "Interjections and Mimetic Formations",
-				summary: "Responses and calls, regional greetings, interjection morphology and verbal exceptions, sound imitation, and restricted mimetic formations."
-			}
-		]
-	},
-	{
-		title: "Part XIX — Discourse and the Grammar of Oral Literature",
-		chapters: [
-			{
-				slug: "oral-literature-genre-taxonomy",
-				title: "Oral-Literary Genres and Their Regional Names",
-				summary: "Functional classifications, the four-way Chitose comparison, performance features, overlapping regional labels, and narrative perspective."
-			},
-			{
-				slug: "logophoric-narration-and-reported-discourse",
-				title: "Narrative Person and Reported Speech",
-				summary: "Character perspective, self-quotation, other-speaker reports, ordinary-person alternatives, mixed narration, and competing syntactic and historical accounts."
-			},
-			{
-				slug: "sakehe-refrain-and-sung-verse-structure",
-				title: "Sakehe, Refrains, and Verse Structure",
-				summary: "Refrain placement and meaning, changing voices, syllable counts, and the metrical patterns reported for named performances."
-			},
-			{
-				slug: "parallelism-couplets-and-word-pairs",
-				title: "Parallelism, Couplets, and Paired Expressions",
-				summary: "Paired numbers, contrasting words, repeated structures, and their use in prose as well as verse."
-			},
-			{
-				slug: "poetic-archaic-elevated-register",
-				title: "Poetic and Elevated Language",
-				summary: "Special vocabulary, metrical material, applicative phrasing, and variation within elevated registers."
-			},
-			{
-				slug: "honorific-ritual-and-taboo-registers",
-				title: "Respectful, Ritual, and Avoidance Registers",
-				summary: "Regional honorific address, person and naming in prayer, incantations, and documented mountain and offshore vocabulary."
-			},
-			{
-				slug: "narrative-tam-evidential-patterning-by-genre",
-				title: "Narrative Aspect and Evidentiality",
-				summary: "Narrator and character perspectives, aspect at scene changes, double evidentials, and the scope of published genre comparisons."
-			}
-		]
-	},
-	{
-		title: "Part XX — Diachrony, Reconstruction, and Dialectology",
-		chapters: [
-			{
-				slug: "proto-ainu-segmental-reconstruction",
-				title: "Proto-Ainu Reconstruction: Segments and Prosody",
-				summary: "Documented correspondences, competing consonant and vowel reconstructions, lexical alternatives, and disputed histories of length and accent."
-			},
-			{
-				slug: "final-h-history-and-sakhalin-length-reflex",
-				title: "Sakhalin Final Consonants and Vowel Length",
-				summary: "Final-stop correspondences, suffix alternations, added vowels after r, and the competing histories of length and accent."
-			},
-			{
-				slug: "internal-reconstruction-and-grammaticalization-pathways",
-				title: "Internal Reconstruction and Grammaticalization",
-				summary: "Proposed lexical sources of grammatical forms, the expansion of possessive kor, person and nominalization histories, and limits of segmentation."
-			},
-			{
-				slug: "hokkaido-dialect-classification-and-dialectometry",
-				title: "Dialect Classification and Dialectometry",
-				summary: "The distinct survey samples, lexical similarity measures, regional groupings, and limits of recent quantitative classifications."
-			},
-			{
-				slug: "hokkaido-phonological-microvariation",
-				title: "Hokkaido Dialect Variation in Sound and Grammar",
-				summary: "Accent systems, lexical sound correspondences, person and verbal number, and regional connective and aspectual forms."
-			},
-			{
-				slug: "hokkaido-lexical-dialectology-and-the-dialect-atlas",
-				title: "Lexical Geography and Survey History",
-				summary: "Overlapping distributions of mouth terms, interrogatives, and kinship vocabulary, with competing histories and changing survey coverage."
-			},
-			{
-				slug: "sakhalin-and-kuril-ainu-contrast",
-				title: "Sakhalin and Northern Kuril Comparisons",
-				summary: "Documentary scope, Sakhalin sound and grammatical contrasts, possession, number, person, numerals, and Northern Kuril evidence."
-			}
-		]
-	},
-	{
-		title: "Part XXI — Language Contact and the Lexicon",
-		chapters: [
-			{
-				slug: "japanese-loanwords-in-ainu",
-				title: "Japanese Loans and Their Adaptation",
-				summary: "Documented borrowings, historical donor pronunciation, uncertain details, proposed dating, and continued lexical adaptation."
-			},
-			{
-				slug: "ainu-loanwords-and-toponymy-in-japanese",
-				title: "Ainu Loans and Place Names in Japanese",
-				summary: "Borrowed words, regional river terminology, documented place-name explanations, and qualified plant-name reconstructions."
-			},
-			{
-				slug: "northern-contact-nivkh-tungusic-manchu",
-				title: "Northern Contact and Borrowing",
-				summary: "Sakhalin contact networks, item-specific loan directions, Japanese and continental routes, and possible grammatical convergence."
-			},
-			{
-				slug: "macro-comparison-and-deep-contact-controversies",
-				title: "Distant Comparison and Early Contact",
-				summary: "External-affiliation proposals, disputed early Japanese contact, and the evidential limits of archaeological and linguistic histories."
-			},
-			{
-				slug: "lexical-semantic-fields-synopsis",
-				title: "Lexical Fields as Grammatical Evidence",
-				summary: "Plant, body-part, and weather expressions illustrating possession, number, predication, and regional lexical meanings."
-			}
-		]
-	},
-	{
-		title: "Part XXII — Glossed Texts",
-		chapters: [
-			{
-				slug: "uwepeker-prose-tale",
-				title: "A Glossed Passage from a Chitose Prose Tale",
-				summary: "A continuous advice sentence from Shirasawa Nabe’s 1993 Pananpe–Penanpe performance, with four tiers and generic-person analysis."
-			},
-			{
-				slug: "heroic-and-divine-verse",
-				title: "Glossed Openings from Abuta and Horobetsu Verse",
-				summary: "Four-tier excerpts comparing fourth-person and exclusive-plural narration, with source line boundaries and metrical material explained."
-			},
-			{
-				slug: "inonno-itak-ritual-prayer",
-				title: "A Glossed Ritual Prayer Opening",
-				summary: "An invocation and worship statement from Motozō Nabesawa’s lower Saru prayer, with person, applicatives, and the formal ending analyzed."
-			},
-			{
-				slug: "everyday-conversation-text",
-				title: "A Glossed Asahikawa Teaching Conversation",
-				summary: "A wellbeing and water-request exchange attributed to Sugimura Fusa and Kawamura Tome in the provisional Akor Itak study transcript."
-			},
-			{
-				slug: "sakhalin-contrast-text",
-				title: "A Glossed Sakhalin Teaching Dialogue",
-				summary: "Murasaki’s bowl dialogue with four tiers, contrasting possessive constructions and the use of final particles in statements and questions."
-			}
-		]
-	},
-	{
-		title: "Part XXIII — Reference Apparatus (Back Matter)",
-		chapters: [
-			{
-				slug: "glossary-grammatical-terms",
+				slug: "glossary-of-grammatical-terms",
 				title: "Glossary of Grammatical Terms",
-				summary: "English definitions and chapter links for argument structure, person, word classes, derivation, time, evidence, sound structure, and change."
-			},
-			{
-				slug: "abbreviations-glossing-symbols",
-				title: "Abbreviations and Glossing Conventions",
-				summary: "The example tiers, boundary notation, source-label differences, current gloss inventory, and dialect tags."
-			},
-			{
-				slug: "consolidated-references-bibliography",
-				title: "References and Bibliography",
-				summary: "Primary materials, grammatical studies, and comparative works, with original titles, publication details, and intermediary-source conventions."
-			},
-			{
-				slug: "index-of-subjects",
-				title: "Index of Chapter and Section Topics",
-				summary: "Alphabetical navigation by chapter and section title, with links to the relevant discussions."
+				summary: "Definitions of key descriptive and typological terms as used in this reference grammar, with cross-references to the main chapters."
 			},
 			{
 				slug: "index-of-grammatical-morphemes",
-				title: "Index of Grammatical Forms and Constructions",
-				summary: "Selected person forms, nominal morphology, derived predicates, clause constructions, and discourse expressions linked to their analyses."
+				title: "Index of Grammatical Morphemes",
+				summary: "Curated finding aid linking Hokkaido Ainu grammatical affixes, particles, auxiliaries, and constructions to the chapters where they are analysed."
 			},
 			{
 				slug: "index-of-examples-sources-dialects",
-				title: "Index of Examples by Source and Dialect",
-				summary: "Displayed example occurrences grouped by cited source and supplied dialect label, with provenance and construction status kept distinct."
+				title: "Index of Examples, Sources, and Dialects",
+				summary: "Index of displayed interlinear examples grouped by cited source and dialect label."
+			},
+			{
+				slug: "index-of-subjects",
+				title: "Index of Subjects",
+				summary: "Alphabetical index of chapter and section topics across the reference grammar."
 			}
 		]
 	}

@@ -17,7 +17,7 @@ import { bibliography, type BibEntry } from '../src/lib/grammar/bibliography.ts'
 import { dialectLabels } from '../src/lib/grammar/abbreviations.ts';
 
 export const APPARATUS_CHAPTERS = new Set([
-	'consolidated-references-bibliography',
+	'glossary-of-grammatical-terms',
 	'index-of-examples-sources-dialects',
 	'index-of-grammatical-morphemes',
 	'index-of-subjects'
