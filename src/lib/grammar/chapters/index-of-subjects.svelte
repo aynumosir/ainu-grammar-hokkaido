@@ -6,16 +6,14 @@
 
 <S t="Finding a discussion" id="using-index">
 	<p>
-		This index lists chapter and section titles alphabetically. A title can lead to several
-		discussions; a link to a section opens the relevant part of that chapter. Titles describe the
-		subject of a discussion and can include an analysis compared with alternatives.
+		This index lists chapter and section titles across Chapters 1–25 in alphabetical order. A
+		heading may point to more than one location; section links open the specific section within the
+		target chapter.
 	</p>
 	<p>
-		For definitions, see <Xr ch="glossary-grammatical-terms" />. For Ainu forms and constructions,
-		use
-		<Xr ch="index-of-grammatical-morphemes" />; for example provenance, use <Xr
-			ch="index-of-examples-sources-dialects"
-		/>.
+		For definitions of grammatical terms, see <Xr ch="glossary-of-grammatical-terms" />. For Ainu
+		affixes, particles, and constructions, use <Xr ch="index-of-grammatical-morphemes" />; for
+		example provenance by source and dialect, use <Xr ch="index-of-examples-sources-dialects" />.
 	</p>
 </S>
 
@@ -25,10 +23,12 @@
 			<dt>{entry.term}</dt>
 			<dd>
 				{#each entry.targets as target, i}
+					{@const num = chapterNumber(target.chapter)}
+					{@const meta = chapterBySlug(target.chapter)}
 					{#if i > 0};
 					{/if}
 					<a href={`/grammar/${target.chapter}${target.section ? `#${target.section}` : ''}`}>
-						{chapterNumber(target.chapter)}. {chapterBySlug(target.chapter)?.title}{target.section
+						{num ? `${num}. ` : ''}{meta?.title ?? target.chapter}{target.section
 							? ' (section)'
 							: ''}
 					</a>
